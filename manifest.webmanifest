@@ -1,7 +1,7 @@
 {
   "name": "Warung Pintar",
   "short_name": "Warung Pintar",
-  "description": "Kasir, stok, dan laba untuk warung Indonesia.",
+  "description": "Kasir, stok, laba, dan kasbon untuk warung Indonesia.",
   "lang": "id",
   "dir": "ltr",
   "start_url": "./",

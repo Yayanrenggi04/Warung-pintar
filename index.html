@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0e7a4b">
-<meta name="description" content="Warung Pintar: kasir, stok, dan laba untuk warung Indonesia. Gratis, tanpa iklan, tetap jalan saat sinyal hilang.">
+<meta name="description" content="Warung Pintar: kasir, stok, dan laba untuk warung Indonesia. Mulai gratis, tanpa iklan, tetap jalan saat sinyal hilang.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Warung Pintar">
 <meta property="og:title" content="Warung Pintar: kasir, stok, dan laba untuk warung">
-<meta property="og:description" content="Warung Pintar: kasir, stok, dan laba untuk warung Indonesia. Gratis, tanpa iklan, tetap jalan saat sinyal hilang.">
+<meta property="og:description" content="Warung Pintar: kasir, stok, dan laba untuk warung Indonesia. Mulai gratis, tanpa iklan, tetap jalan saat sinyal hilang.">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Warung Pintar">
@@ -478,6 +478,91 @@ select.input { appearance: none; padding-right: 36px; background-image: url("dat
 details.how > summary { cursor: pointer; font-size: 13.5px; font-weight: 600; color: var(--brand-ink); padding: 4px 0; }
 details.how ol { margin: 8px 0; padding-left: 20px; font-size: 13px; color: var(--fg-2); display: grid; gap: 4px; }
 .danger-zone { border-color: var(--bad-line); }
+
+/* ---------- Premium ---------- */
+a.btn { text-decoration: none; }
+.pm-pill { display: inline-flex; align-items: center; gap: 6px; min-height: 32px; padding: 0 12px; border-radius: 99px; border: 1px solid var(--accent); background: var(--accent-soft); color: var(--accent-ink); font: 700 12.5px/1 var(--font-ui); cursor: pointer; white-space: nowrap; }
+.pm-pill:hover { filter: brightness(.97); }
+.pm-pill .ic { width: 15px; height: 15px; }
+.pm-pill[data-on="1"] { background: var(--brand-soft); border-color: var(--brand); color: var(--brand-ink); }
+.nav-item.pm-nav .ic { color: var(--accent); }
+.badge.pm { background: var(--accent-soft); color: var(--accent-ink); }
+.badge.pm::before { display: none; }
+.pm-sec { grid-column: 1 / -1; display: flex; align-items: center; gap: 10px; font: 700 18px/1.3 var(--font-display); letter-spacing: -.02em; margin-top: 8px; }
+.pm-ins { margin-top: 8px; }
+.span-12 { grid-column: 1 / -1; }
+.pm-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; align-items: start; }
+.pm-grid > .card { display: grid; gap: 14px; }
+.pm-wide { grid-column: 1 / -1; }
+.pm-st h2 { font: 700 20px/1.25 var(--font-display); letter-spacing: -.02em; }
+.pm-st .badge { justify-self: start; }
+.pm-price { display: flex; align-items: baseline; gap: 8px; }
+.pm-price b { font: 700 34px/1 var(--font-display); letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
+.pm-price span { color: var(--muted); font-size: 14px; }
+.pm-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+.pm-list li { display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 12px; align-items: start; }
+.pm-list .pm-ic { width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; background: var(--brand-soft); color: var(--brand-ink); }
+.pm-list .pm-ic .ic { width: 18px; height: 18px; }
+.pm-list b { display: block; font-size: 14.5px; font-weight: 600; }
+.pm-list .d { font-size: 13.5px; color: var(--muted); line-height: 1.5; }
+.pm-cmp { width: 100%; border-collapse: collapse; font-size: 14px; }
+.pm-cmp th, .pm-cmp td { padding: 10px 8px; border-top: 1px solid var(--line); text-align: center; }
+.pm-cmp th:first-child, .pm-cmp td:first-child { text-align: left; }
+.pm-cmp thead th { border-top: 0; font-size: 12.5px; color: var(--muted); font-weight: 600; }
+.pm-cmp .no { color: var(--muted-2); }
+.pm-cmp .yes { color: var(--brand); }
+.pm-cmp .ic { width: 18px; height: 18px; vertical-align: middle; }
+.pm-limit { margin: -8px 0 14px; font-size: 13px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: center; }
+.pm-limit.full { color: var(--warn-ink); font-weight: 600; }
+.pm-limit .link { font-weight: 600; }
+.pm-lock { display: grid; gap: 14px; }
+.pm-lock .teasers { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+.pm-lock .teaser { padding: 12px 14px; border-radius: 12px; background: var(--surface-2); border: 1px solid var(--line); display: grid; gap: 2px; }
+.pm-lock .teaser b { font: 700 18px/1.3 var(--font-ui); font-variant-numeric: tabular-nums; }
+.pm-lock .teaser span { font-size: 12.5px; color: var(--muted); }
+.pm-target { display: grid; gap: 8px; margin-bottom: 16px; }
+.pm-target .row { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-size: 14px; }
+.pm-delta { font-weight: 700; font-size: 12.5px; }
+.pm-delta.up { color: var(--brand-ink); }
+.pm-delta.down { color: var(--bad-ink); }
+.pm-hours { display: flex; align-items: flex-end; gap: 3px; height: 76px; }
+.pm-hours i { flex: 1; min-width: 0; border-radius: 3px 3px 0 0; background: var(--chart-rev); min-height: 2px; }
+.pm-hours i.top { background: var(--brand); }
+.pm-hx { display: flex; justify-content: space-between; font-size: 11.5px; color: var(--muted); margin-top: 4px; }
+.pm-req { display: grid; gap: 10px; padding: 12px 0; border-top: 1px solid var(--line); }
+.pm-req:first-child { border-top: 0; padding-top: 2px; }
+.pm-req .acts { display: flex; gap: 8px; flex-wrap: wrap; }
+.pm-pre { white-space: pre-wrap; overflow-wrap: anywhere; padding: 12px 14px; border-radius: 12px; background: var(--surface-2); border: 1px solid var(--line); font-size: 14px; line-height: 1.55; }
+.pm-fields { border: 0; margin: 0; padding: 0; min-width: 0; display: grid; gap: 14px; }
+.pm-fields:disabled { opacity: .55; }
+.kb-row { display: grid; gap: 8px; }
+.kb-lock { justify-self: start; }
+.kb-bal { font: 700 24px/1.2 var(--font-ui); font-variant-numeric: tabular-nums; }
+.kb-bal.owes { color: var(--warn-ink); }
+.kb-item { width: 100%; background: none; border-left: 0; border-right: 0; border-bottom: 0; text-align: left; font: inherit; color: inherit; cursor: pointer; }
+.kb-item:hover .t { color: var(--brand-ink); }
+.kb-log { max-height: 220px; overflow-y: auto; display: grid; }
+.kb-log > div { display: flex; justify-content: space-between; gap: 12px; padding: 8px 0; border-top: 1px solid var(--line); font-size: 13.5px; }
+.kb-log > div:first-child { border-top: 0; }
+.kb-up { color: var(--warn-ink); font-variant-numeric: tabular-nums; }
+.kb-down { color: var(--brand-ink); font-variant-numeric: tabular-nums; }
+@media (max-width: 760px) {
+  .pm-grid { grid-template-columns: minmax(0, 1fr); }
+  .pm-ins .span-4, .pm-ins .span-8 { grid-column: 1 / -1; }
+}
+
+.lp-plans { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; max-width: 820px; }
+.lp-plan { display: grid; align-content: start; gap: 16px; padding: 28px; border-radius: 20px; background: var(--surface); border: 1px solid var(--line); box-shadow: var(--shadow-1); }
+.lp-plan.lp-pro { border-color: var(--accent); box-shadow: var(--shadow-2); }
+.lp-plan .badge { justify-self: start; }
+.lp-plan h3 { font: 700 20px/1.25 var(--font-display); letter-spacing: -.02em; }
+.lp-amt { display: flex; align-items: baseline; gap: 8px; }
+.lp-amt b { font: 700 36px/1 var(--font-display); letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
+.lp-amt span { color: var(--muted); font-size: 14px; }
+.lp-plan ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; font-size: 15px; }
+.lp-plan li { display: grid; grid-template-columns: 20px minmax(0, 1fr); gap: 10px; align-items: start; }
+.lp-plan li .ic { width: 18px; height: 18px; color: var(--brand); margin-top: 2px; }
+@media (max-width: 760px) { .lp-plans { grid-template-columns: minmax(0, 1fr); } }
 
 /* ---------- Dialog + toast ---------- */
 dialog.modal { width: min(520px, calc(100vw - 32px)); max-height: calc(100dvh - 40px); padding: 0; border: 1px solid var(--line); border-radius: 20px; background: var(--surface); color: var(--fg); box-shadow: var(--shadow-pop); overflow: auto; }
@@ -1104,7 +1189,7 @@ body.on-landing::before { content: ""; position: fixed; inset: 0 0 auto; height:
     <path class="chk" d="M371 387 L385 401 L411 371" fill="none" stroke="#fff" stroke-width="12.5" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
 </g>
-</symbol><symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol><symbol id="i-lock" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol><symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></symbol><symbol id="i-eyeoff" viewBox="0 0 24 24"><path d="M9.88 9.88a3 3 0 1 0 4.24 4.24"/><path d="M10.73 5.08A10.43 10.43 0 0 1 12 5c7 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68"/><path d="M6.61 6.61A13.53 13.53 0 0 0 2 12s3 7 10 7a9.74 9.74 0 0 0 5.39-1.61"/><path d="m2 2 20 20"/></symbol><symbol id="i-home" viewBox="0 0 24 24"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></symbol><symbol id="i-scan" viewBox="0 0 24 24"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M8 7v10"/><path d="M12 7v10"/><path d="M17 7v10"/></symbol><symbol id="i-box" viewBox="0 0 24 24"><path d="m7.5 4.27 9 5.15"/><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></symbol><symbol id="i-history" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></symbol><symbol id="i-sliders" viewBox="0 0 24 24"><path d="M21 4h-7"/><path d="M10 4H3"/><path d="M21 12h-9"/><path d="M8 12H3"/><path d="M21 20h-5"/><path d="M12 20H3"/><path d="M14 2v4"/><path d="M8 10v4"/><path d="M16 18v4"/></symbol><symbol id="i-wifioff" viewBox="0 0 24 24"><path d="M12 20h.01"/><path d="M8.5 16.43a5 5 0 0 1 7 0"/><path d="M5 12.86a10 10 0 0 1 5.17-2.69"/><path d="M19 12.86a10 10 0 0 0-2-1.52"/><path d="M2 8.82a15 15 0 0 1 4.18-2.64"/><path d="M22 8.82a15 15 0 0 0-11.29-3.76"/><path d="m2 2 20 20"/></symbol><symbol id="i-logout" viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></symbol><symbol id="i-wallet" viewBox="0 0 24 24"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></symbol><symbol id="i-trend" viewBox="0 0 24 24"><path d="m22 7-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/></symbol><symbol id="i-coins" viewBox="0 0 24 24"><circle cx="8" cy="8" r="6"/><path d="M18.09 10.37A6 6 0 1 1 10.34 18"/><path d="M7 6h1v4"/><path d="m16.71 13.88.7.71-2.82 2.82"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></symbol><symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol><symbol id="i-camera" viewBox="0 0 24 24"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3z"/><circle cx="12" cy="13" r="3"/></symbol><symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol><symbol id="i-phone" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></symbol><symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></symbol><symbol id="i-upload" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m17 8-5-5-5 5"/><path d="M12 3v12"/></symbol><symbol id="i-table" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M3 15h18"/><path d="M12 3v18"/></symbol><symbol id="i-arrowright" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol><symbol id="i-arrowleft" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></symbol><symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol><symbol id="i-cloud" viewBox="0 0 24 24"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></symbol><symbol id="i-cloudcheck" viewBox="0 0 24 24"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/><path d="m9.5 13.2 2 2 3.8-3.8"/></symbol><symbol id="i-cloudoff" viewBox="0 0 24 24"><path d="M5.78 5.78A7 7 0 0 0 9 19h8.5a4.5 4.5 0 0 0 1.31-.2"/><path d="M21.53 16.5A4.5 4.5 0 0 0 17.5 10h-1.79A7 7 0 0 0 10 5.01"/><path d="m2 2 20 20"/></symbol><symbol id="i-refresh" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></symbol><symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M10 11v6"/><path d="M14 11v6"/></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol><symbol id="i-pencil" viewBox="0 0 24 24"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/><path d="m15 5 4 4"/></symbol><symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></symbol><symbol id="i-cart" viewBox="0 0 24 24"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></symbol></svg>
+</symbol><symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol><symbol id="i-lock" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol><symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></symbol><symbol id="i-eyeoff" viewBox="0 0 24 24"><path d="M9.88 9.88a3 3 0 1 0 4.24 4.24"/><path d="M10.73 5.08A10.43 10.43 0 0 1 12 5c7 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68"/><path d="M6.61 6.61A13.53 13.53 0 0 0 2 12s3 7 10 7a9.74 9.74 0 0 0 5.39-1.61"/><path d="m2 2 20 20"/></symbol><symbol id="i-home" viewBox="0 0 24 24"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></symbol><symbol id="i-scan" viewBox="0 0 24 24"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M8 7v10"/><path d="M12 7v10"/><path d="M17 7v10"/></symbol><symbol id="i-box" viewBox="0 0 24 24"><path d="m7.5 4.27 9 5.15"/><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></symbol><symbol id="i-history" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></symbol><symbol id="i-sliders" viewBox="0 0 24 24"><path d="M21 4h-7"/><path d="M10 4H3"/><path d="M21 12h-9"/><path d="M8 12H3"/><path d="M21 20h-5"/><path d="M12 20H3"/><path d="M14 2v4"/><path d="M8 10v4"/><path d="M16 18v4"/></symbol><symbol id="i-wifioff" viewBox="0 0 24 24"><path d="M12 20h.01"/><path d="M8.5 16.43a5 5 0 0 1 7 0"/><path d="M5 12.86a10 10 0 0 1 5.17-2.69"/><path d="M19 12.86a10 10 0 0 0-2-1.52"/><path d="M2 8.82a15 15 0 0 1 4.18-2.64"/><path d="M22 8.82a15 15 0 0 0-11.29-3.76"/><path d="m2 2 20 20"/></symbol><symbol id="i-logout" viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></symbol><symbol id="i-wallet" viewBox="0 0 24 24"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></symbol><symbol id="i-trend" viewBox="0 0 24 24"><path d="m22 7-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/></symbol><symbol id="i-coins" viewBox="0 0 24 24"><circle cx="8" cy="8" r="6"/><path d="M18.09 10.37A6 6 0 1 1 10.34 18"/><path d="M7 6h1v4"/><path d="m16.71 13.88.7.71-2.82 2.82"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></symbol><symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol><symbol id="i-camera" viewBox="0 0 24 24"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3z"/><circle cx="12" cy="13" r="3"/></symbol><symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol><symbol id="i-phone" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></symbol><symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></symbol><symbol id="i-upload" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m17 8-5-5-5 5"/><path d="M12 3v12"/></symbol><symbol id="i-table" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M3 15h18"/><path d="M12 3v18"/></symbol><symbol id="i-arrowright" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol><symbol id="i-arrowleft" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></symbol><symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol><symbol id="i-cloud" viewBox="0 0 24 24"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></symbol><symbol id="i-cloudcheck" viewBox="0 0 24 24"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/><path d="m9.5 13.2 2 2 3.8-3.8"/></symbol><symbol id="i-cloudoff" viewBox="0 0 24 24"><path d="M5.78 5.78A7 7 0 0 0 9 19h8.5a4.5 4.5 0 0 0 1.31-.2"/><path d="M21.53 16.5A4.5 4.5 0 0 0 17.5 10h-1.79A7 7 0 0 0 10 5.01"/><path d="m2 2 20 20"/></symbol><symbol id="i-refresh" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></symbol><symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M10 11v6"/><path d="M14 11v6"/></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol><symbol id="i-pencil" viewBox="0 0 24 24"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/><path d="m15 5 4 4"/></symbol><symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></symbol><symbol id="i-crown" viewBox="0 0 24 24"><path d="M11.562 3.266a.5.5 0 0 1 .876 0L15.39 8.87a1 1 0 0 0 1.516.294L21.183 5.5a.5.5 0 0 1 .798.519l-2.834 10.246a1 1 0 0 1-.956.734H5.81a1 1 0 0 1-.957-.734L2.02 6.02a.5.5 0 0 1 .798-.519l4.276 3.664a1 1 0 0 0 1.516-.294z"/><path d="M5 21h14"/></symbol><symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol><symbol id="i-receipt" viewBox="0 0 24 24"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 17.5v-11"/></symbol><symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol><symbol id="i-cart" viewBox="0 0 24 24"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></symbol></svg>
 
 <!-- ============ BERANDA: halaman publik sebelum masuk ============ -->
 <div class="lp" id="landing" data-mode="local" hidden>
@@ -1113,6 +1198,7 @@ body.on-landing::before { content: ""; position: fixed; inset: 0 0 auto; height:
       <button class="lp-brand" type="button" data-lp-top aria-label="Warung Pintar, kembali ke atas"><svg class="mark" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><use href="#wp-mark"/></svg><b>Warung <span>Pintar</span></b></button>
       <nav class="lp-links" aria-label="Bagian halaman">
         <button class="lp-link" type="button" data-lp-scroll="lpFitur">Fitur</button>
+        <button class="lp-link" type="button" data-lp-scroll="lpHarga">Harga</button>
         <button class="lp-link" type="button" data-lp-scroll="lpCara">Cara kerja</button>
         <button class="lp-link" type="button" data-lp-scroll="lpPasang">Pasang di HP</button>
         <button class="lp-link" type="button" data-lp-scroll="lpTanya">Tanya jawab</button>
@@ -1131,16 +1217,16 @@ body.on-landing::before { content: ""; position: fixed; inset: 0 0 auto; height:
     <section class="lp-hero">
       <div class="lp-wrap lp-hero-in">
         <div class="lp-copy">
-          <span class="lp-chip"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Gratis untuk warung dan toko kecil</span>
+          <span class="lp-chip"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Mulai gratis untuk warung dan toko kecil</span>
           <h1>Warung rapi, <em>untung jelas.</em></h1>
-          <p class="lp-sub">Kasir, stok, dan laporan laba dalam satu aplikasi. Dipakai dari HP, tetap jalan tanpa sinyal, dan tanpa biaya langganan.</p>
+          <p class="lp-sub">Kasir, stok, dan laporan laba dalam satu aplikasi. Dipakai dari HP dan tetap jalan tanpa sinyal. Mulai gratis, Premium Rp 30.000 per bulan jika butuh lebih.</p>
           <div class="lp-cta">
             <button class="btn lg" type="button" data-lp-go="register">Daftar gratis<svg class="ic" aria-hidden="true" focusable="false"><use href="#i-arrowright"/></svg></button>
             <button class="btn secondary lg" type="button" data-lp-go="login">Masuk</button>
             <button class="btn ghost lg" type="button" data-install><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg>Pasang aplikasi</button>
           </div>
           <ul class="lp-points">
-            <li><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Tanpa biaya langganan</li>
+            <li><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Mulai gratis, tanpa kartu kredit</li>
             <li><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Bisa dipakai offline</li>
             <li><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Pasang di layar HP</li>
           </ul>
@@ -1248,8 +1334,47 @@ body.on-landing::before { content: ""; position: fixed; inset: 0 0 auto; height:
       </div>
     </section>
 
+    <!-- Harga -->
+    <section class="lp-sec lp-alt" id="lpHarga">
+      <div class="lp-wrap">
+        <div class="lp-head lp-rv">
+          <span class="lp-eyebrow">Harga</span>
+          <h2>Mulai gratis, tambah Premium saat warung makin ramai</h2>
+          <p>Kasir, stok, dan laporan laba dasar gratis selamanya. Premium Rp 30.000 per bulan untuk fitur tambahan. Tanpa kontrak dan tidak diperpanjang otomatis.</p>
+        </div>
+        <div class="lp-plans lp-rv">
+          <article class="lp-plan">
+            <h3>Gratis</h3>
+            <div class="lp-amt"><b>Rp 0</b><span>selamanya</span></div>
+            <ul>
+              <li><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Kasir dan scan barcode</li>
+              <li><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Stok sampai 50 produk</li>
+              <li><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Riwayat dan laporan laba</li>
+              <li><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Cetak struk</li>
+              <li><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Simpan di server, banyak perangkat</li>
+            </ul>
+            <button class="btn lg secondary block" type="button" data-lp-go="register">Daftar gratis</button>
+          </article>
+          <article class="lp-plan lp-pro">
+            <span class="badge pm">Paling lengkap</span>
+            <h3>Premium</h3>
+            <div class="lp-amt"><b>Rp 30.000</b><span>per bulan</span></div>
+            <ul>
+              <li><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Semua fitur Gratis</li>
+              <li><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Produk tanpa batas</li>
+              <li><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Saran belanja dan analisis penjualan</li>
+              <li><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Kasbon pelanggan dengan pengingat WhatsApp</li>
+              <li><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Struk sendiri: alamat, telepon, pesan penutup</li>
+              <li><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Target penjualan harian</li>
+            </ul>
+            <button class="btn lg block" type="button" data-lp-go="register">Daftar, lalu coba Premium</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <!-- Cara kerja -->
-    <section class="lp-sec lp-alt" id="lpCara">
+    <section class="lp-sec" id="lpCara">
       <div class="lp-wrap">
         <div class="lp-head lp-rv">
           <span class="lp-eyebrow">Cara kerja</span>
@@ -1265,7 +1390,7 @@ body.on-landing::before { content: ""; position: fixed; inset: 0 0 auto; height:
     </section>
 
     <!-- Pasang di HP + data -->
-    <section class="lp-sec" id="lpPasang">
+    <section class="lp-sec lp-alt" id="lpPasang">
       <div class="lp-wrap">
         <div class="lp-head lp-rv">
           <span class="lp-eyebrow">Pasang di HP</span>
@@ -1297,7 +1422,7 @@ body.on-landing::before { content: ""; position: fixed; inset: 0 0 auto; height:
     </section>
 
     <!-- Tanya jawab -->
-    <section class="lp-sec lp-alt" id="lpTanya">
+    <section class="lp-sec" id="lpTanya">
       <div class="lp-wrap lp-faq-wrap">
         <div class="lp-head lp-rv">
           <span class="lp-eyebrow">Tanya jawab</span>
@@ -1305,8 +1430,8 @@ body.on-landing::before { content: ""; position: fixed; inset: 0 0 auto; height:
         </div>
         <div class="lp-faq lp-rv">
           <details>
-            <summary>Apakah Warung Pintar benar-benar gratis?<i><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-chevron"/></svg></i></summary>
-            <p>Ya. Tidak ada biaya langganan, iklan, atau fitur yang dikunci.</p>
+            <summary>Apakah Warung Pintar gratis?<i><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-chevron"/></svg></i></summary>
+            <p>Fitur dasar gratis selamanya: kasir, stok sampai 50 produk, riwayat, laporan laba, dan cetak struk. Premium Rp 30.000 per bulan membuka produk tanpa batas, saran belanja, kasbon, struk sendiri, dan target harian. Tidak ada iklan, dan Premium tidak diperpanjang otomatis.</p>
           </details>
           <details>
             <summary>Apakah butuh internet?<i><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-chevron"/></svg></i></summary>
@@ -1333,7 +1458,7 @@ body.on-landing::before { content: ""; position: fixed; inset: 0 0 auto; height:
     </section>
 
     <!-- Privasi dan syarat -->
-    <section class="lp-sec lp-legal-sec" id="lpLegal">
+    <section class="lp-sec lp-alt lp-legal-sec" id="lpLegal">
       <div class="lp-wrap">
         <div class="lp-head lp-rv">
           <h2>Privasi dan syarat penggunaan</h2>
@@ -1352,6 +1477,7 @@ body.on-landing::before { content: ""; position: fixed; inset: 0 0 auto; height:
               <p><span data-only="sb">Di perangkat Anda dan di akun Anda pada layanan basis data cloud Supabase, dengan server di luar Indonesia. Setiap akun hanya bisa membaca dan mengubah datanya sendiri. Kata sandi disimpan dalam bentuk acak (hash) sehingga tidak bisa dibaca kembali.</span><span data-only="local">Hanya di perangkat ini. Tidak ada data yang dikirim ke server.</span></p>
               <h3>Layanan lain yang bisa terlibat</h3>
               <ul>
+                <li>Jika Anda berlangganan Premium, kami menyimpan nama pengirim, metode, dan kode tagihan yang Anda isi, serta status langganan, hanya untuk mencocokkan dan mengaktifkan pembayaran. Kami tidak menyimpan nomor kartu atau rekening Anda.</li>
                 <li>Pemindai barcode memproses gambar kamera di perangkat dan tidak mengunggahnya. Di sebagian browser, pustaka pemindai diunduh sekali dari jsDelivr.</li>
                 <li>Jika Anda mengisi tautan Google Sheets di Pengaturan, laporan laba dikirim ke spreadsheet milik Anda sendiri.</li>
               </ul>
@@ -1370,8 +1496,8 @@ body.on-landing::before { content: ""; position: fixed; inset: 0 0 auto; height:
             <summary>Syarat penggunaan<i><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-chevron"/></svg></i></summary>
             <div class="lp-legal-body">
               <p class="lp-legal-date">Diperbarui 23 November 2026</p>
-              <h3>Layanan gratis</h3>
-              <p>Warung Pintar gratis dipakai. Tidak ada pembayaran di dalam aplikasi.</p>
+              <h3>Paket Gratis dan Premium</h3>
+              <p>Fitur dasar gratis. Premium berbayar Rp 30.000 per bulan (1, 3, 6, atau 12 bulan sekaligus). Pembayaran lewat transfer ke pemilik layanan, lalu Premium diaktifkan setelah pembayaran dikonfirmasi. Tidak ada tagihan otomatis: setelah masa Premium habis, akun kembali ke paket Gratis dan data Anda tetap tersimpan. Pembayaran yang sudah dikonfirmasi tidak dikembalikan, kecuali ada kesalahan dari pihak kami.</p>
               <h3>Tanggung jawab Anda</h3>
               <p>Data yang dicatat adalah tanggung jawab Anda. Jaga kerahasiaan kata sandi dan unduh cadangan secara berkala.</p>
               <h3>Pemakaian wajar</h3>
@@ -1393,7 +1519,7 @@ body.on-landing::before { content: ""; position: fixed; inset: 0 0 auto; height:
       <div class="lp-wrap lp-band-in lp-rv">
         <div>
           <h2>Mulai catat jualan hari ini</h2>
-          <p>Daftar dalam satu menit. Gratis, tanpa kartu kredit.</p>
+          <p>Daftar dalam satu menit. Mulai gratis, tanpa kartu kredit.</p>
         </div>
         <div class="lp-cta">
           <button class="btn light lg" type="button" data-lp-go="register">Daftar gratis<svg class="ic" aria-hidden="true" focusable="false"><use href="#i-arrowright"/></svg></button>
@@ -1408,11 +1534,12 @@ body.on-landing::before { content: ""; position: fixed; inset: 0 0 auto; height:
       <div class="lp-foot-top">
         <div class="lp-foot-brand">
           <div class="lp-foot-id"><svg class="mark" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><use href="#wp-mark"/></svg><b>Warung <span>Pintar</span></b></div>
-          <p>Kasir, stok, dan laba untuk warung Indonesia. Gratis, tanpa iklan.</p>
+          <p>Kasir, stok, dan laba untuk warung Indonesia. Mulai gratis, tanpa iklan.</p>
         </div>
         <nav class="lp-foot-col" aria-label="Produk">
           <h3>Produk</h3>
           <button class="link" type="button" data-lp-scroll="lpFitur">Fitur</button>
+          <button class="link" type="button" data-lp-scroll="lpHarga">Harga</button>
           <button class="link" type="button" data-lp-scroll="lpCara">Cara kerja</button>
           <button class="link" type="button" data-lp-scroll="lpPasang">Pasang di HP</button>
         </nav>
@@ -1429,7 +1556,7 @@ body.on-landing::before { content: ""; position: fixed; inset: 0 0 auto; height:
           <button class="link" type="button" data-lp-go="register">Daftar gratis</button>
         </nav>
       </div>
-      <p class="lp-copy-r">&copy; 2026 Warung Pintar. Gratis, tanpa iklan. Angka pada gambar contoh hanya ilustrasi.</p>
+      <p class="lp-copy-r">&copy; 2026 Warung Pintar. Mulai gratis, tanpa iklan. Angka pada gambar contoh hanya ilustrasi.</p>
     </div>
   </footer>
 </div>
@@ -1480,7 +1607,7 @@ body.on-landing::before { content: ""; position: fixed; inset: 0 0 auto; height:
       </form>
 
       <form id="formRegister" novalidate hidden>
-        <div><h1>Buat akun warung</h1><p class="lead">Gratis, tanpa biaya langganan.</p></div>
+        <div><h1>Buat akun warung</h1><p class="lead">Mulai gratis. Premium opsional.</p></div>
         <div class="form-error" id="rgErr" role="alert" hidden></div>
         <div class="form-ok" id="rgOk" role="status" hidden></div>
         <div class="row2">
@@ -1583,6 +1710,9 @@ body.on-landing::before { content: ""; position: fixed; inset: 0 0 auto; height:
       <a class="nav-item" href="#stok" data-go="stok"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-box"/></svg><span>Stok</span><span class="pill" id="navLow" data-n="0"></span></a>
       <a class="nav-item" href="#riwayat" data-go="riwayat"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-history"/></svg><span>Riwayat</span></a>
       <a class="nav-item" href="#pengaturan" data-go="pengaturan"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-sliders"/></svg><span>Pengaturan</span></a>
+      <a class="nav-item" href="#kasbon" data-go="kasbon"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-users"/></svg><span>Kasbon</span></a>
+      <a class="nav-item pm-nav" id="navPrem" href="#premium" data-go="premium"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-crown"/></svg><span>Premium</span></a>
+      <a class="nav-item pm-nav" id="navOwner" href="#pemilik" data-go="pemilik" hidden><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-crown"/></svg><span>Panel pemilik</span></a>
     </nav>
     <div class="side-foot">
       <div class="sync-pill" id="syncPill" data-s="off" role="status"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-cloud"/></svg><span></span></div>
@@ -1601,6 +1731,7 @@ body.on-landing::before { content: ""; position: fixed; inset: 0 0 auto; height:
       <div style="display:flex;align-items:center;gap:10px">
         <span class="sync-pill" id="syncPillTop" data-s="off" role="status"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-cloud"/></svg><span></span></span>
         <span class="net-pill" id="netPillTop">Offline</span>
+        <button class="pm-pill" id="btnPmTop" type="button" data-go="premium" data-on="0" hidden><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-crown"/></svg><span>Premium</span></button>
         <button class="avatar" id="topAvatar" type="button" data-go="pengaturan" aria-label="Pengaturan akun" style="border:0">W</button>
       </div>
     </header>
@@ -1647,6 +1778,8 @@ body.on-landing::before { content: ""; position: fixed; inset: 0 0 auto; height:
           <div><span class="l">Perlu restok</span><span class="v" id="sLow">0 produk</span></div>
         </div>
 
+        <div class="card pm-target" id="targetCard" hidden></div>
+
         <div class="dash-grid">
           <article class="card span-8 anim" style="--d:6">
             <div class="card-head">
@@ -1673,6 +1806,7 @@ body.on-landing::before { content: ""; position: fixed; inset: 0 0 auto; height:
             <div class="list" id="expList"></div>
           </article>
         </div>
+        <div class="dash-grid pm-ins" id="insights"></div>
       </section>
 
       <!-- Kasir -->
@@ -1715,6 +1849,11 @@ body.on-landing::before { content: ""; position: fixed; inset: 0 0 auto; height:
               <div class="quick" id="quickCash"></div>
               <div class="sum-row soft"><span>Kembalian</span><b id="cChange">-</b></div>
               <div class="sum-row soft"><span>Estimasi laba</span><b id="cProfit">Rp 0</b></div>
+              <div class="kb-row" id="kbRow" hidden>
+                <label class="check" for="swKb"><input type="checkbox" id="swKb"><span><b>Catat sebagai kasbon</b><span class="hint">Sisa yang belum dibayar dicatat sebagai utang pelanggan.</span></span></label>
+                <div class="kb-pick" id="kbPick" hidden style="display:grid;gap:8px"><select class="input" id="kbCust" aria-label="Pelanggan"></select><input class="input" id="kbNew" placeholder="Nama pelanggan baru" maxlength="40" autocomplete="off" hidden><button class="link" type="button" data-go="kasbon" style="justify-self:start">Buka daftar kasbon</button></div>
+              </div>
+              <button class="btn secondary sm kb-lock" id="kbLock" type="button" hidden>Catat sebagai kasbon <span class="badge pm">Premium</span></button>
               <label class="check print-row" for="swPrint"><input type="checkbox" id="swPrint"><span><b>Cetak struk</b><span class="hint">Pilih untuk setiap transaksi. Pilihan terakhir diingat.</span></span></label>
               <button class="btn lg block" id="payBtn" type="button">Selesaikan penjualan</button>
             </div>
@@ -1728,6 +1867,7 @@ body.on-landing::before { content: ""; position: fixed; inset: 0 0 auto; height:
           <div><p class="eyebrow">Stok</p><h1>Daftar produk</h1></div>
           <div class="head-actions"><button class="btn" id="btnAddProduct" type="button"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-plus"/></svg>Tambah produk</button></div>
         </header>
+        <div class="pm-limit" id="stockLimit" hidden></div>
         <div class="card table-card">
           <div class="toolbar">
             <div class="search"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-search"/></svg><input class="input" id="stockSearch" type="search" placeholder="Cari nama atau barcode" aria-label="Cari produk" autocomplete="off"></div>
@@ -1764,6 +1904,8 @@ body.on-landing::before { content: ""; position: fixed; inset: 0 0 auto; height:
       <section class="page" id="pg-pengaturan" hidden>
         <header class="page-head"><div><p class="eyebrow">Pengaturan</p><h1>Toko dan akun</h1></div></header>
         <div class="settings">
+          <article class="card" id="planCard"></article>
+
           <article class="card">
             <div><h2 class="card-title">Profil toko</h2><p class="card-sub">Nama ini tampil di sapaan dan menu.</p></div>
             <div class="field"><label for="stShop">Nama toko</label><input class="input" id="stShop" maxlength="40" autocomplete="off"></div>
@@ -1779,6 +1921,19 @@ body.on-landing::before { content: ""; position: fixed; inset: 0 0 auto; height:
               <button class="btn secondary" id="btnCloudSync" type="button"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-refresh"/></svg>Sinkron sekarang</button>
               <button class="btn secondary" id="btnCloudPull" type="button"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>Muat ulang dari server</button>
             </div>
+          </article>
+
+          <article class="card" id="premSet">
+            <div><h2 class="card-title">Struk dan target <span class="badge pm">Premium</span></h2><p class="card-sub">Tampil di struk dan di Beranda.</p></div>
+            <p class="hint" id="premSetNote">Bagian ini aktif dengan Premium. Isian Anda tetap tersimpan.</p>
+            <fieldset class="pm-fields" id="pmFields">
+              <div class="field"><label for="stTarget">Target penjualan harian (Rp)</label><input class="input" id="stTarget" type="number" inputmode="numeric" min="0" placeholder="0"></div>
+              <div class="field"><label for="stAddr">Alamat di struk</label><input class="input" id="stAddr" maxlength="80" autocomplete="off"></div>
+              <div class="field"><label for="stTel">Telepon di struk</label><input class="input" id="stTel" maxlength="20" inputmode="tel" autocomplete="off"></div>
+              <div class="field"><label for="stFoot">Pesan penutup struk</label><input class="input" id="stFoot" maxlength="60" autocomplete="off" placeholder="Terima kasih sudah berbelanja"></div>
+              <div class="field"><label for="stPaper">Lebar kertas</label><select class="input" id="stPaper"><option value="80">80 mm</option><option value="58">58 mm</option></select></div>
+            </fieldset>
+            <div class="btn-row"><button class="btn" id="btnSavePrem" type="button">Simpan</button></div>
           </article>
 
           <article class="card">
@@ -1836,6 +1991,83 @@ body.on-landing::before { content: ""; position: fixed; inset: 0 0 auto; height:
               <button class="btn danger-soft" id="btnDeleteAccount" type="button" hidden><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-trash"/></svg>Hapus akun</button>
             </div>
             <p class="hint" id="stVersion"></p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Kasbon -->
+      <section class="page" id="pg-kasbon" hidden>
+        <header class="page-head">
+          <div><p class="eyebrow">Kasbon</p><h1>Utang pelanggan</h1></div>
+          <div class="head-actions"><button class="btn" id="btnAddCust" type="button"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-plus"/></svg>Tambah pelanggan</button></div>
+        </header>
+        <div id="kbBody"></div>
+      </section>
+
+      <!-- Premium -->
+      <section class="page" id="pg-premium" hidden>
+        <header class="page-head"><div><p class="eyebrow">Premium</p><h1>Langganan Warung Pintar</h1></div></header>
+        <div class="pm-grid">
+          <article class="card pm-st" id="pmStatus"></article>
+          <article class="card" id="pmBuy"></article>
+          <article class="card">
+            <div><h2 class="card-title">Yang Anda dapat dengan Premium</h2><p class="card-sub">Semua dipakai langsung di aplikasi ini.</p></div>
+            <ul class="pm-list">
+              <li><span class="pm-ic"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-box"/></svg></span><div><b>Produk tanpa batas</b><span class="d">Paket Gratis memuat sampai 50 produk. Dengan Premium, tambah produk sebanyak yang Anda jual.</span></div></li>
+              <li><span class="pm-ic"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-cart"/></svg></span><div><b>Saran belanja</b><span class="d">Daftar barang yang akan habis, berapa yang sebaiknya dibeli, dan perkiraan biayanya. Dihitung dari penjualan Anda sendiri.</span></div></li>
+              <li><span class="pm-ic"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-trend"/></svg></span><div><b>Analisis penjualan</b><span class="d">Jam paling ramai, barang lambat laku beserta modal yang tertahan, dan perbandingan dengan periode sebelumnya.</span></div></li>
+              <li><span class="pm-ic"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-users"/></svg></span><div><b>Kasbon pelanggan</b><span class="d">Catat utang, terima cicilan, dan kirim pengingat lewat WhatsApp. Pilih Catat sebagai kasbon langsung di Kasir.</span></div></li>
+              <li><span class="pm-ic"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-receipt"/></svg></span><div><b>Struk sendiri</b><span class="d">Alamat, nomor telepon, dan pesan penutup sendiri. Pilih kertas 58 atau 80 mm. Tanpa tulisan Warung Pintar di struk.</span></div></li>
+              <li><span class="pm-ic"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-target"/></svg></span><div><b>Target harian</b><span class="d">Tentukan target penjualan per hari dan lihat progresnya di Beranda.</span></div></li>
+            </ul>
+          </article>
+          <article class="card">
+            <div><h2 class="card-title">Gratis dan Premium</h2><p class="card-sub">Fitur dasar tetap gratis selamanya.</p></div>
+            <table class="pm-cmp">
+              <thead><tr><th></th><th>Gratis</th><th>Premium</th></tr></thead>
+              <tbody>
+                <tr><td>Kasir, riwayat, laporan laba</td><td class="yes"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></td><td class="yes"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></td></tr>
+                <tr><td>Simpan di server, banyak perangkat</td><td class="yes"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></td><td class="yes"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></td></tr>
+                <tr><td>Cetak struk</td><td class="yes"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></td><td class="yes"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></td></tr>
+                <tr><td>Jumlah produk</td><td>50</td><td>Tanpa batas</td></tr>
+                <tr><td>Saran belanja dan analisis</td><td class="no">-</td><td class="yes"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></td></tr>
+                <tr><td>Kasbon pelanggan</td><td class="no">-</td><td class="yes"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></td></tr>
+                <tr><td>Struk sendiri</td><td class="no">-</td><td class="yes"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></td></tr>
+                <tr><td>Target harian</td><td class="no">-</td><td class="yes"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></td></tr>
+              </tbody>
+            </table>
+          </article>
+          <article class="card pm-wide" id="pmHistory" hidden></article>
+        </div>
+      </section>
+
+      <!-- Panel pemilik -->
+      <section class="page" id="pg-pemilik" hidden>
+        <header class="page-head">
+          <div><p class="eyebrow">Pemilik</p><h1>Panel langganan</h1></div>
+          <div class="head-actions"><button class="btn secondary" id="btnOwnerRefresh" type="button"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-refresh"/></svg>Muat ulang</button></div>
+        </header>
+        <div class="kpis" id="ownKpis"></div>
+        <div class="pm-grid">
+          <article class="card pm-wide">
+            <div><h2 class="card-title">Menunggu konfirmasi</h2><p class="card-sub">Cocokkan kode tagihan dan nominal dengan mutasi rekening atau e-wallet Anda, lalu setujui.</p></div>
+            <div id="ownPending"></div>
+          </article>
+          <article class="card">
+            <div><h2 class="card-title">Cara pembayaran</h2><p class="card-sub">Tampil ke pelanggan setelah membuat tagihan. Isi nomor rekening atau e-wallet Anda.</p></div>
+            <div class="field"><label for="ownText">Petunjuk pembayaran</label><textarea class="input" id="ownText" rows="6" maxlength="1200" placeholder="Contoh:&#10;Bank ... no. rekening ... a.n. ...&#10;DANA/OVO ... a.n. ..." style="min-height:130px;padding-top:10px;resize:vertical"></textarea></div>
+            <div class="field"><label for="ownWa">Nomor WhatsApp untuk bukti bayar (opsional)</label><input class="input" id="ownWa" inputmode="tel" placeholder="0812..." autocomplete="off"></div>
+            <div class="btn-row"><button class="btn" id="btnSaveBilling" type="button">Simpan cara pembayaran</button></div>
+          </article>
+          <article class="card">
+            <div><h2 class="card-title">Aktifkan atau hentikan manual</h2><p class="card-sub">Untuk pelanggan yang bayar tunai atau hadiah. Aktivasi manual tidak dihitung sebagai pendapatan.</p></div>
+            <div class="field"><label for="ownEmail">Email pelanggan</label><input class="input" id="ownEmail" type="email" autocomplete="off" placeholder="pelanggan@email.com"></div>
+            <div class="field"><label for="ownMonths">Lama</label><select class="input" id="ownMonths"><option value="1">1 bulan</option><option value="2">2 bulan</option><option value="3">3 bulan</option><option value="6">6 bulan</option><option value="12">12 bulan</option></select></div>
+            <div class="btn-row"><button class="btn" id="btnGrant" type="button">Aktifkan Premium</button><button class="btn danger-soft" id="btnRevoke" type="button">Hentikan Premium</button></div>
+          </article>
+          <article class="card pm-wide">
+            <div><h2 class="card-title">Pelanggan Premium aktif</h2></div>
+            <div class="list" id="ownActive"></div>
           </article>
         </div>
       </section>
@@ -1920,6 +2152,53 @@ body.on-landing::before { content: ""; position: fixed; inset: 0 0 auto; height:
   <div class="modal-foot" style="justify-content:center"><button type="button" class="btn lg" id="saleClose" style="min-width:200px">Penjualan baru</button></div>
 </dialog>
 
+<dialog class="modal" id="dlgUpsell" aria-labelledby="upTitle">
+  <div class="modal-head"><h2 id="upTitle">Fitur Premium</h2><button class="icon-btn" type="button" data-close aria-label="Tutup"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-x"/></svg></button></div>
+  <div class="modal-body"><p id="upText"></p><p class="hint" id="upNote"></p></div>
+  <div class="modal-foot"><button type="button" class="btn secondary" data-close>Nanti saja</button><button type="button" class="btn" id="upGo">Lihat Premium</button></div>
+</dialog>
+
+<dialog class="modal" id="dlgPay" aria-labelledby="payTitle">
+  <form id="formPay" novalidate>
+    <div class="modal-head"><h2 id="payTitle">Berlangganan Premium</h2><button class="icon-btn" type="button" data-close aria-label="Tutup"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-x"/></svg></button></div>
+    <div class="modal-body">
+      <div class="form-error" id="payErr" role="alert" hidden></div>
+      <div id="payStep1">
+        <div class="sum-row"><span id="payDur">1 bulan Premium</span><b id="payAmt">Rp 30.000</b></div>
+        <div class="field"><label for="payMethod">Bayar lewat</label><select class="input" id="payMethod"><option>Transfer bank</option><option>E-wallet</option><option>QRIS</option><option>Lainnya</option></select></div>
+        <div class="field"><label for="payName">Nama pengirim</label><input class="input" id="payName" maxlength="60" autocomplete="off" placeholder="Nama di rekening atau e-wallet"></div>
+        <div class="field"><label for="payNote">Catatan (opsional)</label><input class="input" id="payNote" maxlength="120" autocomplete="off"></div>
+        <p class="hint">Setelah menekan Buat tagihan, Anda mendapat kode tagihan dan cara pembayaran.</p>
+      </div>
+      <div id="payStep2" hidden>
+        <p>Transfer tepat <b id="payAmt2"></b> dan tulis kode <b id="payRef"></b> di berita atau catatan transfer.</p>
+        <div class="pm-pre" id="payHow"></div>
+        <div class="btn-row"><button class="btn secondary sm" id="payCopy" type="button">Salin kode</button><a class="btn secondary sm" id="payWa" target="_blank" rel="noopener" hidden>Kirim bukti lewat WhatsApp</a></div>
+        <p class="hint">Setelah pemilik mengecek pembayaran, Premium aktif dan halaman Premium diperbarui sendiri.</p>
+      </div>
+    </div>
+    <div class="modal-foot"><button type="button" class="btn secondary" data-close id="payCancel">Batal</button><button type="submit" class="btn" id="paySubmit">Buat tagihan</button></div>
+  </form>
+</dialog>
+
+<dialog class="modal" id="dlgCustAdd" aria-labelledby="caTitle">
+  <form id="formCustAdd" novalidate>
+    <div class="modal-head"><h2 id="caTitle">Tambah pelanggan</h2><button class="icon-btn" type="button" data-close aria-label="Tutup"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-x"/></svg></button></div>
+    <div class="modal-body">
+      <div class="form-error" id="caErr" role="alert" hidden></div>
+      <div class="field"><label for="caName">Nama pelanggan</label><input class="input" id="caName" maxlength="40" autocomplete="off"></div>
+      <div class="field"><label for="caPhone">Nomor WhatsApp (opsional)</label><input class="input" id="caPhone" inputmode="tel" maxlength="20" autocomplete="off" placeholder="0812..."></div>
+    </div>
+    <div class="modal-foot"><button type="button" class="btn secondary" data-close>Batal</button><button type="submit" class="btn">Simpan</button></div>
+  </form>
+</dialog>
+
+<dialog class="modal" id="dlgCust" aria-labelledby="cuTitle">
+  <div class="modal-head"><h2 id="cuTitle">Pelanggan</h2><button class="icon-btn" type="button" data-close aria-label="Tutup"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-x"/></svg></button></div>
+  <div class="modal-body" id="cuBody"></div>
+  <div class="modal-foot" id="cuFoot"></div>
+</dialog>
+
 <div class="toast-host" id="toastHost" role="status" aria-live="polite"></div>
 
 <script>
@@ -1938,7 +2217,7 @@ const CONFIG = {
   /* Email kontak yang tampil di kaki halaman dan di kebijakan privasi. Kosongkan untuk menyembunyikannya. */
   CONTACT_EMAIL: '',
 };
-const VERSION = '2.1';
+const VERSION = '2.2';
 const IN_FRAME = (() => { try { return self !== top; } catch (e) { return true; } })();
 
 /* ---------- helpers ---------- */
@@ -2200,7 +2479,7 @@ const Auth = {
    Warung Pintar 2.0 - data, derived numbers, pages
    =================================================================== */
 
-let user = null, P = [], SALES = [], EXP = [], PROFILE = {}, UP = {};
+let user = null, P = [], SALES = [], EXP = [], CUST = [], PROFILE = {}, UP = {};
 let PREFS = ls.get('wp2:prefs', {}) || {};
 let per = 'today', page = 'beranda', cart = {}, pane = 'items';
 let posQuery = '', stockQuery = '', stockFilter = 'all', histPer = '30';
@@ -2216,21 +2495,27 @@ const cleanProducts = a => (Array.isArray(a) ? a : []).filter(Boolean).map((p, i
 const cleanSales = a => (Array.isArray(a) ? a : []).filter(s => s && Array.isArray(s.items)).map(s => ({
   ...(s.id ? { id: String(s.id).slice(0, 80) } : {}), t: num(s.t, Date.now()),
   items: s.items.map(i => ({ id: num(i.id), e: String(i.e || '📦').slice(0, 4), n: String(i.n || 'Produk').slice(0, 60), q: Math.max(1, Math.floor(num(i.q, 1))), p: Math.max(0, num(i.p)), c: i.c == null ? null : Math.max(0, num(i.c)) })),
-  total: Math.max(0, num(s.total)), disc: Math.max(0, num(s.disc)), cash: Math.max(0, num(s.cash)), ...(s.demo ? { demo: 1 } : {}),
+  total: Math.max(0, num(s.total)), disc: Math.max(0, num(s.disc)), cash: Math.max(0, num(s.cash)), ...(num(s.bon) > 0 ? { bon: Math.round(num(s.bon)), cust: num(s.cust) } : {}), ...(s.demo ? { demo: 1 } : {}),
 }));
 const cleanExpenses = a => (Array.isArray(a) ? a : []).filter(Boolean).map((e, i) => ({
   id: num(e.id, Date.now() + i), c: String(e.c || 'Lainnya').slice(0, 30), n: String(e.n || e.c || 'Lainnya').slice(0, 60),
   a: Math.max(0, num(e.a)), t: num(e.t, Date.now()), ...(e.demo ? { demo: 1 } : {}),
 }));
 
+const cleanCustomers = a => (Array.isArray(a) ? a : []).filter(Boolean).map((c, i) => ({
+  id: num(c.id, Date.now() + i), n: String(c.n || 'Pelanggan').slice(0, 40), ph: String(c.ph || '').replace(/[^\d+]/g, '').slice(0, 20), t: num(c.t, Date.now()),
+  log: (Array.isArray(c.log) ? c.log : []).slice(-400).filter(Boolean).map(x => ({ t: num(x.t, Date.now()), a: Math.round(num(x.a)), ...(x.note ? { note: String(x.note).slice(0, 60) } : {}), ...(x.sid ? { sid: String(x.sid).slice(0, 80) } : {}) })),
+}));
+
 function loadData() {
   P = cleanProducts(ls.get(K('p'), []));
   SALES = cleanSales(ls.get(K('s'), []));
   EXP = cleanExpenses(ls.get(K('e'), []));
+  CUST = cleanCustomers(ls.get(K('k'), []));
   PROFILE = ls.get(K('prof'), {}) || {};
   UP = ls.get(K('up'), {}) || {};
 }
-function saveData() { ls.set(K('p'), P); ls.set(K('s'), SALES); ls.set(K('e'), EXP); queueSync(); Cloud.queue(); }
+function saveData() { ls.set(K('p'), P); ls.set(K('s'), SALES); ls.set(K('e'), EXP); ls.set(K('k'), CUST); queueSync(); Cloud.queue(); }
 const saveProfile = () => { ls.set(K('prof'), PROFILE); Cloud.queue(); };
 const saveUP = () => ls.set(K('up'), UP);
 const savePrefs = () => ls.set('wp2:prefs', PREFS);
@@ -2332,13 +2617,512 @@ function count(el, to, fmt = rp, dur = 750, delay = 0) {
 let enterAt = 0;
 const entryDelay = () => Math.max(0, enterAt - Date.now());
 
+/* ---------- Premium: Rp 30.000 per bulan. Bayar manual, lalu dikonfirmasi pemilik. ---------- */
+const FREE_PRODUCTS = 50;
+class PlanError extends Error { constructor(code, detail) { super(code); this.code = code; this.detail = detail; } }
+const PLAN_MSG = {
+  network: 'Tidak bisa terhubung ke server. Coba lagi saat online.',
+  auth: 'Sesi masuk berakhir. Keluar lalu masuk lagi.',
+  setup: 'Fitur Premium belum siap di server.',
+  forbidden: 'Akses ditolak.',
+  too_many_pending: 'Anda sudah punya 3 tagihan yang menunggu. Selesaikan atau batalkan salah satunya dulu.',
+  user_not_found: 'Email itu belum terdaftar di Warung Pintar.',
+  already_decided: 'Permintaan ini sudah diproses.',
+  not_found: 'Permintaan tidak ditemukan.',
+  bad_months: 'Pilihan lama langganan tidak valid.',
+  bad_info: 'Teks cara pembayaran terlalu panjang.',
+  server: 'Server sedang bermasalah. Coba lagi sebentar lagi.',
+  unknown: 'Belum berhasil. Coba lagi.',
+};
+const planMsg = e => PLAN_MSG[e && e.code] || PLAN_MSG.unknown;
+
+/* Status langganan datang dari server (tabel yang tidak bisa diubah pelanggan). Salinan di perangkat hanya untuk tampilan saat offline. */
+const Plan = (() => {
+  const blank = () => ({ until: 0, admin: false, price: 30000, info: {}, requests: [], skew: 0, at: 0 });
+  let st = blank(), demo = false, timer = 0, inflight = null, gen = 0;
+  const online = () => !!(SB.on && user && Auth.mode === 'supabase' && (getSession() || {}).mode === 'supabase');
+  const now = () => Date.now() + st.skew;
+  const premium = () => demo || st.admin || st.until > now();
+  const sig = () => JSON.stringify([st.until, st.admin, st.price, st.info, st.requests]);
+  const save = () => { if (user) ls.set(K('plan'), st); };
+
+  async function rpc(name, body) {
+    for (let attempt = 0; attempt < 2; attempt++) {
+      let token;
+      try { token = await Auth.token(attempt > 0); } catch (e) { throw new PlanError(e && (e.code === 'network' || e.code === 'server') ? e.code : 'auth'); }
+      if (!token) throw new PlanError('auth');
+      const ctl = new AbortController(), tm = setTimeout(() => ctl.abort(), 20000);
+      let res;
+      try {
+        res = await fetch(SB.url + '/rest/v1/rpc/' + name, {
+          method: 'POST', signal: ctl.signal, body: JSON.stringify(body || {}),
+          headers: { apikey: CONFIG.SUPABASE_ANON_KEY, Authorization: 'Bearer ' + token, 'Content-Type': 'application/json', Accept: 'application/json' },
+        });
+      } catch (e) { throw new PlanError('network'); } finally { clearTimeout(tm); }
+      let data = null;
+      try { data = await res.json(); } catch (e) { /* kosong */ }
+      if (res.status === 401 && attempt === 0) continue;
+      if (!res.ok) {
+        const msg = String((data && (data.message || data.error)) || '');
+        const known = ['too_many_pending', 'user_not_found', 'already_decided', 'not_found', 'bad_months', 'bad_info', 'auth_required', 'forbidden'].find(k => msg.includes(k));
+        const code = known === 'auth_required' ? 'auth' : known
+          || (res.status === 404 || (data && data.code === 'PGRST202') ? 'setup' : res.status === 403 ? 'forbidden' : res.status >= 500 ? 'server' : 'unknown');
+        throw new PlanError(code, msg);
+      }
+      return data;
+    }
+    throw new PlanError('auth');
+  }
+
+  function load() {
+    const c = user ? ls.get(K('plan'), null) : null;
+    st = Object.assign(blank(), c && typeof c === 'object' ? c : {});
+    if (!st.info || typeof st.info !== 'object') st.info = {};
+    if (!Array.isArray(st.requests)) st.requests = [];
+  }
+  async function refresh() {
+    if (!online()) return false;
+    if (inflight) return inflight;
+    const my = gen;
+    inflight = (async () => {
+      try {
+        const d = await rpc('wp_my_plan');
+        if (my !== gen || !user || !d) return false;
+        const before = premium(), s0 = sig();
+        st = {
+          until: num(d.until), admin: !!d.admin, price: num(d.price, 30000) || 30000,
+          info: d.info && typeof d.info === 'object' ? d.info : {}, requests: Array.isArray(d.requests) ? d.requests : [],
+          skew: num(d.now) ? num(d.now) - Date.now() : 0, at: Date.now(),
+        };
+        save();
+        const after = premium();
+        if (!before && after && !st.admin) toast('Premium aktif. Terima kasih sudah berlangganan.', { ms: 5000 });
+        if (s0 !== sig()) { paintPlan(); render(); }
+        return true;
+      } catch (e) { return false; } finally { inflight = null; }
+    })();
+    return inflight;
+  }
+  function tick() {
+    clearTimeout(timer);
+    if (!user) return;
+    const pending = st.requests.some(r => r.status === 'pending');
+    const wait = document.hidden ? 300000 : (pending && page === 'premium') ? 20000 : 180000;
+    timer = setTimeout(async () => { await refresh(); tick(); }, wait);
+  }
+  return {
+    premium, online,
+    admin: () => st.admin, until: () => st.until, price: () => st.price, info: () => st.info, requests: () => st.requests,
+    daysLeft: () => Math.max(0, Math.ceil((st.until - now()) / DAY)),
+    isDemo: () => demo, setDemo(v) { demo = !!v; },
+    refresh, tick,
+    init() { gen++; load(); paintPlan(); refresh(); tick(); },
+    reset() { gen++; clearTimeout(timer); st = blank(); demo = false; inflight = null; paintPlan(); },
+    async request(months, method, payer, note) {
+      const r = await rpc('wp_request_premium', { p_months: months, p_method: method, p_payer: payer, p_note: note });
+      refresh();
+      return r;
+    },
+    async cancel(id) { await rpc('wp_cancel_request', { p_id: id }); await refresh(); },
+    overview: () => rpc('wp_admin_overview'),
+    decide: (id, ok) => rpc('wp_admin_decide', { p_id: id, p_approve: ok }),
+    grant: (email, months) => rpc('wp_admin_grant', { p_email: email, p_months: months }),
+    revoke: email => rpc('wp_admin_revoke', { p_email: email }),
+    async setBilling(info) { await rpc('wp_admin_set_billing', { p_info: info }); await refresh(); },
+  };
+})();
+
+/* ---------- Premium: tampilan ---------- */
+let pmMonths = 1, payReq = null, custId = null, ownData = null, ownAt = 0, ownBusy = false, ownFilled = false;
+const PM_MONTHS = [1, 3, 6, 12];
+const custBal = c => sum(c.log, x => x.a);
+const waNumber = s => { let d = String(s || '').replace(/\D/g, ''); if (d.startsWith('0')) d = '62' + d.slice(1); else if (d.startsWith('8')) d = '62' + d; return d.length >= 9 ? d : ''; };
+const longDate = t => fDate(t, { day: 'numeric', month: 'long', year: 'numeric' });
+function resetPremiumUi() { pmMonths = 1; payReq = null; custId = null; ownData = null; ownAt = 0; ownFilled = false; }
+
+function paintPlan() {
+  const pill = $('#btnPmTop'); if (!pill) return;
+  const adm = Plan.admin(), prem = Plan.premium();
+  pill.hidden = !user;
+  pill.dataset.on = (adm || prem) ? '1' : '0';
+  pill.dataset.go = adm ? 'pemilik' : 'premium';
+  pill.querySelector('span').textContent = adm ? 'Pemilik' : 'Premium';
+  $('#navPrem').hidden = adm; $('#navOwner').hidden = !adm;
+  $('#navPrem').querySelector('span').textContent = prem ? 'Premium aktif' : 'Premium';
+}
+
+/* ---------- ajakan berlangganan ---------- */
+const UPSELL = {
+  products: ['Batas ' + FREE_PRODUCTS + ' produk tercapai', 'Paket Gratis memuat sampai ' + FREE_PRODUCTS + ' produk. Dengan Premium, tambah produk sebanyak yang Anda jual.'],
+  kasbon: ['Kasbon pelanggan', 'Catat utang pelanggan, terima cicilan, dan kirim pengingat lewat WhatsApp. Fitur ini ada di Premium.'],
+  struk: ['Struk sendiri', 'Tulis alamat, nomor telepon, dan pesan penutup di struk, lalu pilih kertas 58 atau 80 mm. Fitur ini ada di Premium.'],
+  target: ['Target penjualan harian', 'Atur target harian dan lihat progresnya di Beranda. Fitur ini ada di Premium.'],
+  insights: ['Analisis dan saran belanja', 'Lihat jam paling ramai, barang lambat laku, dan daftar barang yang sebaiknya dibeli. Fitur ini ada di Premium.'],
+};
+function upsell(key) {
+  const u = UPSELL[key] || UPSELL.insights;
+  $('#upTitle').textContent = u[0]; $('#upText').textContent = u[1];
+  $('#upNote').textContent = 'Premium ' + rp(Plan.price()) + ' per bulan. Bayar lewat transfer, tidak diperpanjang otomatis.';
+  openDlg($('#dlgUpsell'));
+}
+function paintLimit() {
+  const el = $('#stockLimit'); if (!el) return;
+  if (Plan.premium()) { el.hidden = true; return; }
+  const n = P.length, full = n >= FREE_PRODUCTS;
+  el.hidden = false; el.className = 'pm-limit' + (full ? ' full' : '');
+  el.innerHTML = '<span>Paket Gratis: ' + n + ' dari ' + FREE_PRODUCTS + ' produk.' + (full ? ' Batas tercapai.' : '') + '</span><button class="link" type="button" data-go="premium">Buka Premium</button>';
+}
+
+/* ---------- halaman Premium ---------- */
+const REQ_ST = { pending: ['Menunggu konfirmasi', 'warn'], approved: ['Disetujui', 'ok'], rejected: ['Ditolak', 'bad'], cancelled: ['Dibatalkan', ''] };
+function renderPremium() {
+  const adm = Plan.admin(), prem = Plan.premium(), dm = Plan.isDemo(), price = Plan.price(), on = Plan.online();
+  let h;
+  if (adm) {
+    h = '<span class="badge ok">Akun pemilik</span><h2>Semua fitur Premium aktif</h2><p class="card-sub">Akun pemilik tidak perlu berlangganan. Pembayaran pelanggan dikonfirmasi di Panel pemilik.</p><div class="btn-row"><button class="btn" type="button" data-go="pemilik">Buka panel pemilik</button></div>';
+  } else if (prem) {
+    h = '<span class="badge ok">Premium aktif</span><h2>' + (dm ? 'Pratinjau Premium' : 'Premium sampai ' + esc(longDate(Plan.until()))) + '</h2><p class="card-sub">' +
+      (dm ? 'Mode pratinjau di layar ini. Tidak ada pembayaran.' : Plan.daysLeft() + ' hari lagi. Perpanjang kapan saja, sisa harinya ikut dihitung.') +
+      '</p><div class="btn-row"><button class="btn secondary" type="button" data-go="kasbon">Buka kasbon</button><button class="btn secondary" type="button" data-go="beranda">Lihat analisis</button></div>';
+  } else {
+    h = '<span class="badge">Paket Gratis</span><h2>Anda memakai paket Gratis</h2><p class="card-sub">Kasir, stok sampai ' + FREE_PRODUCTS + ' produk, riwayat, dan laporan laba tetap gratis. Premium membuka fitur di bawah ini.</p>' +
+      (Plan.until() > 0 ? '<p class="hint">Premium Anda berakhir pada ' + esc(longDate(Plan.until())) + '. Data kasbon dan pengaturan struk Anda tetap tersimpan.</p>' : '');
+  }
+  $('#pmStatus').innerHTML = h;
+
+  const buy = $('#pmBuy'); buy.hidden = adm;
+  if (!adm) {
+    const total = price * pmMonths;
+    let b = '<div><h2 class="card-title">' + (prem && !dm ? 'Perpanjang Premium' : 'Berlangganan Premium') + '</h2></div>' +
+      '<div class="pm-price"><b>' + rp(price) + '</b><span>per bulan</span></div>' +
+      '<div class="seg" id="pmDur" role="group" aria-label="Lama berlangganan">' + PM_MONTHS.map(m => '<button type="button" data-m="' + m + '" aria-pressed="' + (m === pmMonths) + '">' + m + ' bulan</button>').join('') + '</div>' +
+      '<div class="sum-row"><span>Total</span><b>' + rp(total) + '</b></div>';
+    if (on) b += '<button class="btn lg block" type="button" id="pmBuyBtn">Bayar ' + rp(total) + '</button><p class="hint">Bayar lewat transfer ke pemilik. Premium aktif setelah pembayaran dikonfirmasi. Tidak diperpanjang otomatis dan tanpa kartu kredit.</p>';
+    else if (!SB.on) b += '<button class="btn lg block" type="button" id="pmDemoBtn">' + (dm ? 'Matikan pratinjau' : 'Coba pratinjau Premium') + '</button><p class="hint">Pratinjau hanya di layar ini. Berlangganan sungguhan ada di situs Warung Pintar yang dibuka di browser.</p>';
+    else b += '<p class="hint">Akun ini tersimpan di perangkat saja. Premium membutuhkan akun yang tersimpan di server. Buat akun baru lewat halaman pendaftaran.</p>';
+    buy.innerHTML = b;
+  }
+
+  const host = $('#pmHistory'), rq = Plan.requests();
+  host.hidden = !rq.length || adm;
+  if (!host.hidden) {
+    host.innerHTML = '<div><h2 class="card-title">Riwayat pembayaran</h2><p class="card-sub">Tagihan terakhir Anda.</p></div><div>' + rq.map(r => {
+      const s = REQ_ST[r.status] || ['', ''];
+      return '<div class="pm-req"><div class="li" style="padding:0;border:0"><div class="main"><span class="t">' + esc(r.source === 'manual' ? 'Diaktifkan pemilik' : r.ref) + '</span><span class="s">' + r.months + ' bulan, ' +
+        esc(fDate(r.created, { day: 'numeric', month: 'short', year: 'numeric' })) + '</span></div><div class="v">' + (r.amount ? rp(r.amount) : 'Tanpa biaya') + '<small><span class="badge ' + s[1] + '">' + s[0] + '</span></small></div></div>' +
+        (r.status === 'pending' ? '<div class="acts"><button class="btn sm" type="button" data-pay-open="' + esc(r.id) + '">Lihat cara bayar</button><button class="btn secondary sm" type="button" data-pay-cancel="' + esc(r.id) + '">Batalkan</button></div>' : '') + '</div>';
+    }).join('') + '</div>';
+  }
+  if (!adm && on && Plan.requests().some(r => r.status === 'pending')) Plan.tick();
+}
+
+/* ---------- pembayaran ---------- */
+function showPayStep2(r) {
+  payReq = r;
+  const info = Plan.info(), wa = waNumber(info.wa);
+  $('#payTitle').textContent = 'Tagihan ' + r.ref;
+  $('#payStep1').hidden = true; $('#payStep2').hidden = false; hideMsg('#payErr');
+  $('#payAmt2').textContent = rp(r.amount); $('#payRef').textContent = r.ref;
+  $('#payHow').textContent = String(info.text || '').trim() || 'Cara pembayaran belum diisi pemilik.';
+  const a = $('#payWa'); a.hidden = !wa;
+  if (wa) a.href = 'https://wa.me/' + wa + '?text=' + encodeURIComponent('Halo, saya sudah bayar Premium Warung Pintar. Kode ' + r.ref + ', ' + rp(r.amount) + ', email ' + (user ? user.email : '') + '.');
+  const btn = $('#paySubmit'); btn.hidden = false; btn.disabled = false; btn.textContent = 'Selesai';
+  $('#payCancel').hidden = true;
+}
+function openPay(req) {
+  payReq = null; hideMsg('#payErr'); $('#payCancel').hidden = false;
+  if (req) { showPayStep2(req); openDlg($('#dlgPay')); return; }
+  const how = String(Plan.info().text || '').trim();
+  $('#payTitle').textContent = 'Berlangganan Premium';
+  $('#payStep1').hidden = false; $('#payStep2').hidden = true;
+  $('#payDur').textContent = pmMonths + ' bulan Premium'; $('#payAmt').textContent = rp(Plan.price() * pmMonths);
+  $('#payName').value = displayName(); $('#payNote').value = '';
+  const btn = $('#paySubmit'); btn.hidden = false; btn.textContent = 'Buat tagihan'; btn.disabled = !how;
+  if (!how) showMsg('#payErr', 'Cara pembayaran belum diisi oleh pemilik. Coba lagi nanti.');
+  openDlg($('#dlgPay'));
+}
+
+/* ---------- analisis (Beranda) ---------- */
+function insightData() {
+  const now = Date.now(), t0 = startOfDay(now), since30 = t0 - 29 * DAY, since14 = t0 - 13 * DAY;
+  const first = SALES.length ? Math.min(...SALES.map(s => s.t)) : now;
+  const span = Math.min(14, Math.max(1, Math.ceil((now - Math.max(first, since14)) / DAY)));
+  const q14 = {}, sold30 = new Set(), hours = Array(24).fill(0);
+  for (const s of SALES) {
+    if (s.t >= since30) { hours[new Date(s.t).getHours()]++; for (const i of s.items) sold30.add(String(i.id)); }
+    if (s.t >= since14) for (const i of s.items) q14[i.id] = (q14[i.id] || 0) + i.q;
+  }
+  const buy = [];
+  for (const p of P) {
+    const v = (q14[p.id] || 0) / span;
+    if (v > 0) {
+      const left = p.s / v;
+      if (p.s <= p.m || left < 4) { const need = Math.max(1, Math.ceil(v * 10) - p.s); buy.push({ p, left, need, cost: need * p.c }); }
+    } else if (p.s <= p.m && p.m > 0) {
+      const need = Math.max(1, p.m * 2 - p.s); buy.push({ p, left: p.s > 0 ? Infinity : 0, need, cost: need * p.c });
+    }
+  }
+  buy.sort((a, b) => (a.left === b.left ? 0 : a.left < b.left ? -1 : 1) || b.cost - a.cost);
+  const slow = P.filter(p => p.s > 0 && !sold30.has(String(p.id)) && !(p.id > now - 30 * DAY)).sort((a, b) => b.s * b.c - a.s * a.c);
+  const len = per === 'today' ? 1 : per === 'all' ? 30 : +per, curFrom = t0 - (len - 1) * DAY, prevFrom = curFrom - len * DAY;
+  const agg2 = (from, to) => {
+    const ts = SALES.filter(s => s.t >= from && s.t < to), ex = EXP.filter(e => e.t >= from && e.t < to), rev = sum(ts, s => s.total);
+    return { rev, net: rev - sum(ts, saleCost) - sum(ex, e => e.a) };
+  };
+  return { buy, slow, stuck: sum(slow, p => p.s * p.c), hours, len, cur: agg2(curFrom, Infinity), prev: agg2(prevFrom, curFrom), span };
+}
+function deltaHtml(c, p) {
+  if (!p) return c ? '<span class="pm-delta up">baru</span>' : '<span class="pm-delta">-</span>';
+  const x = (c - p) / Math.abs(p), up = x >= 0;
+  return '<span class="pm-delta ' + (up ? 'up' : 'down') + '">' + (up ? '+' : '-') + pct(Math.abs(x)) + '</span>';
+}
+function renderInsights() {
+  const host = $('#insights'); if (!host) return;
+  const d = insightData(), prem = Plan.premium(), owed = sum(CUST, custBal);
+  if (!prem) {
+    host.innerHTML = '<h2 class="pm-sec">Analisis dan saran belanja <span class="badge pm">Premium</span></h2><article class="card pm-lock span-12"><div><h3 class="card-title">Lihat apa yang perlu dibeli minggu ini</h3><p class="card-sub">Premium menghitung dari penjualan Anda sendiri: barang yang akan habis, barang yang tidak laku, dan jam paling ramai.</p></div>' +
+      '<div class="teasers"><div class="teaser"><b>' + d.buy.length + ' barang</b><span>perlu dibeli dalam waktu dekat</span></div><div class="teaser"><b>' + rp(d.stuck) + '</b><span>modal tertahan di barang yang tidak laku 30 hari</span></div></div>' +
+      '<div class="btn-row"><button class="btn" type="button" data-up="insights">Buka analisis Premium</button></div></article>';
+    return;
+  }
+  const lab = d.len === 1 ? 'Hari ini dibanding kemarin' : d.len + ' hari terakhir dibanding ' + d.len + ' hari sebelumnya';
+  const cmp = '<article class="card span-4"><div class="card-head"><div><h3 class="card-title">Naik atau turun?</h3><p class="card-sub">' + lab + '</p></div></div><div class="list">' +
+    '<div class="li"><div class="main"><span class="t">Pendapatan</span><span class="s">sebelumnya ' + rp(d.prev.rev) + '</span></div><div class="v">' + rp(d.cur.rev) + '<small>' + deltaHtml(d.cur.rev, d.prev.rev) + '</small></div></div>' +
+    '<div class="li"><div class="main"><span class="t">Laba bersih</span><span class="s">sebelumnya ' + rp(d.prev.net) + '</span></div><div class="v">' + rp(d.cur.net) + '<small>' + deltaHtml(d.cur.net, d.prev.net) + '</small></div></div></div></article>';
+  const top = d.hours.map((n, h) => ({ n, h })).filter(x => x.n > 0).sort((a, b) => b.n - a.n).slice(0, 3);
+  const maxH = Math.max(1, ...d.hours.slice(5, 24));
+  const bars = d.hours.slice(5, 24).map((n, i) => '<i class="' + (n === maxH && n > 0 ? 'top' : '') + '" style="height:' + Math.max(3, n / maxH * 100).toFixed(0) + '%" title="' + (i + 5) + '.00: ' + n + ' transaksi"></i>').join('');
+  const hrs = '<article class="card span-4"><div class="card-head"><div><h3 class="card-title">Jam paling ramai</h3><p class="card-sub">Transaksi 30 hari terakhir</p></div></div>' +
+    (top.length ? '<div class="pm-hours" aria-hidden="true">' + bars + '</div><div class="pm-hx"><span>05.00</span><span>12.00</span><span>18.00</span><span>23.00</span></div><p class="hint" style="margin-top:8px">Paling ramai: ' + top.map(x => x.h + '.00-' + (x.h + 1) + '.00').join(', ') + '</p>'
+      : emptyState('history', 'Belum cukup data', 'Jam ramai muncul setelah ada penjualan.')) + '</article>';
+  const slow = '<article class="card span-4"><div class="card-head"><div><h3 class="card-title">Barang lambat laku</h3><p class="card-sub">Tidak terjual dalam 30 hari</p></div></div>' +
+    (d.slow.length ? '<div class="list">' + d.slow.slice(0, 4).map(p => '<div class="li"><div class="main"><span class="t">' + esc(p.e + ' ' + p.n) + '</span><span class="s">stok ' + p.s + '</span></div><div class="v">' + rp(p.s * p.c) + '</div></div>').join('') + '</div><p class="hint" style="margin-top:8px">Modal tertahan ' + rp(d.stuck) + (d.slow.length > 4 ? ' di ' + d.slow.length + ' barang' : '') + '</p>'
+      : emptyState('check', 'Semua barang laku', 'Tidak ada stok yang diam selama 30 hari.')) + '</article>';
+  const kb = '<article class="card span-4"><div class="card-head"><div><h3 class="card-title">Kasbon pelanggan</h3><p class="card-sub">Utang yang belum dibayar</p></div></div><div class="kb-bal' + (owed > 0 ? ' owes' : '') + '">' + rp(owed) + '</div><p class="hint">' +
+    (CUST.filter(c => custBal(c) > 0).length ? CUST.filter(c => custBal(c) > 0).length + ' pelanggan masih berutang' : 'Tidak ada utang berjalan') + '</p><div class="btn-row"><button class="btn secondary sm" type="button" data-go="kasbon">Buka kasbon</button></div></article>';
+  const stockTxt = b => b.p.s <= 0 ? 'Habis' : isFinite(b.left) ? 'Stok ' + b.p.s + ', cukup sekitar ' + Math.max(0, Math.floor(b.left)) + ' hari' : 'Stok ' + b.p.s + ', di bawah minimum';
+  const shop = '<article class="card span-8"><div class="card-head"><div><h3 class="card-title">Saran belanja</h3><p class="card-sub">Dari penjualan ' + d.span + ' hari terakhir. Jumlah beli dihitung sampai cukup 10 hari.</p></div></div>' +
+    (d.buy.length ? '<div class="list">' + d.buy.slice(0, 8).map(b => '<div class="li"><div class="main"><span class="t">' + esc(b.p.e + ' ' + b.p.n) + '</span><span class="s">' + stockTxt(b) + '</span></div><div class="v">Beli ' + b.need + '<small>sekitar ' + rp(b.cost) + '</small></div></div>').join('') + '</div><p class="hint" style="margin-top:8px">Perkiraan total belanja ' + rp(sum(d.buy, b => b.cost)) + (d.buy.length > 8 ? ' untuk ' + d.buy.length + ' barang' : '') + '</p>'
+      : emptyState('check', 'Stok aman', 'Belum ada barang yang perlu dibeli dalam waktu dekat.')) + '</article>';
+  host.innerHTML = '<h2 class="pm-sec">Analisis dan saran belanja <span class="badge pm">Premium</span></h2>' + cmp + hrs + slow + kb + shop;
+}
+function renderTarget() {
+  const card = $('#targetCard'); if (!card) return;
+  const tg = num(PROFILE.target);
+  if (!Plan.premium()) { card.hidden = true; return; }
+  card.hidden = false;
+  if (!(tg > 0)) { card.innerHTML = '<div class="row"><b>Target penjualan harian</b><button class="link" type="button" data-go="pengaturan">Atur target</button></div>'; return; }
+  const today = periodStats('today').rev, k = Math.min(1, today / tg);
+  card.innerHTML = '<div class="row"><b>Target hari ini</b><span>' + rp(today) + ' dari ' + rp(tg) + ' (' + Math.round(today / tg * 100) + '%)</span></div><div class="meter"><i style="width:' + (k * 100).toFixed(1) + '%"></i></div><div class="hint">' +
+    (today >= tg ? 'Target tercapai.' : 'Kurang ' + rp(tg - today) + ' lagi.') + '</div>';
+}
+
+/* ---------- Kasir: kasbon ---------- */
+function paintKb() {
+  const prem = Plan.premium();
+  $('#kbRow').hidden = !prem; $('#kbLock').hidden = prem;
+  if (!prem) return;
+  const on = $('#swKb').checked; $('#kbPick').hidden = !on;
+  const sel = $('#kbCust'), keep = sel.value;
+  const sig = CUST.map(c => c.id + ':' + c.n + ':' + custBal(c)).join('|');
+  if (paintKb.sig !== sig) {
+    paintKb.sig = sig;
+    sel.innerHTML = '<option value="">Pilih pelanggan</option>' + CUST.slice().sort((a, b) => a.n.localeCompare(b.n, 'id')).map(c => '<option value="' + c.id + '">' + esc(c.n) + (custBal(c) > 0 ? ' (utang ' + rp(custBal(c)) + ')' : '') + '</option>').join('') + '<option value="__new">Pelanggan baru</option>';
+    if (keep && [...sel.options].some(o => o.value === keep)) sel.value = keep;
+  }
+  $('#kbNew').hidden = sel.value !== '__new';
+}
+
+/* ---------- Kasbon ---------- */
+function renderKasbon() {
+  const prem = Plan.premium(); $('#btnAddCust').hidden = !prem;
+  const body = $('#kbBody');
+  if (!prem) {
+    body.innerHTML = '<div class="card pm-lock">' + emptyState('users', 'Kasbon adalah fitur Premium', 'Catat utang pelanggan, terima cicilan, dan kirim pengingat lewat WhatsApp.', '<button class="btn sm" type="button" data-go="premium" style="margin-top:8px">Lihat Premium</button>') +
+      (CUST.length ? '<p class="hint" style="text-align:center">Data kasbon Anda (' + CUST.length + ' pelanggan) tetap tersimpan dan muncul lagi saat Premium aktif.</p>' : '') + '</div>';
+    return;
+  }
+  const owed = sum(CUST, custBal), n = CUST.filter(c => custBal(c) > 0).length;
+  const list = CUST.slice().sort((a, b) => custBal(b) - custBal(a) || a.n.localeCompare(b.n, 'id'));
+  body.innerHTML = '<div class="kpis" style="grid-template-columns:repeat(2,minmax(0,1fr))"><article class="card kpi"><div class="kpi-label"><span class="kpi-icon amber">' + ic('wallet') + '</span>Total utang pelanggan</div><div class="kpi-value">' + rp(owed) + '</div><div class="kpi-hint">' + n + ' pelanggan belum lunas</div></article>' +
+    '<article class="card kpi"><div class="kpi-label"><span class="kpi-icon">' + ic('users') + '</span>Pelanggan</div><div class="kpi-value">' + CUST.length + '</div><div class="kpi-hint">tercatat di kasbon</div></article></div>' +
+    (list.length ? '<div class="card">' + list.map(c => {
+      const b = custBal(c), last = c.log.length ? Math.max(...c.log.map(x => x.t)) : c.t;
+      return '<button class="li kb-item" type="button" data-cust="' + c.id + '"><div class="main"><span class="t">' + esc(c.n) + '</span><span class="s">' + (c.ph ? esc(c.ph) + ', ' : '') + 'terakhir ' + esc(fDate(last, { day: 'numeric', month: 'short' })) + '</span></div><div class="v">' + (b > 0 ? rp(b) : '<span class="badge ok">Lunas</span>') + '</div></button>';
+    }).join('') + '</div>' : '<div class="card">' + emptyState('users', 'Belum ada pelanggan', 'Tambahkan pelanggan, atau pilih Catat sebagai kasbon saat menjual di Kasir.') + '</div>');
+}
+function openCust(id) {
+  const c = CUST.find(x => String(x.id) === String(id)); if (!c) return;
+  custId = c.id; paintCust(); openDlg($('#dlgCust'));
+}
+function paintCust() {
+  const c = CUST.find(x => x.id === custId);
+  if (!c) { const d = $('#dlgCust'); if (d.open) d.close(); return; }
+  const bal = custBal(c), wa = waNumber(c.ph);
+  $('#cuTitle').textContent = c.n;
+  const log = c.log.slice().sort((a, b) => b.t - a.t).map(x => '<div><span>' + esc(fDate(x.t, { day: 'numeric', month: 'short' }) + ', ' + (x.note || (x.a > 0 ? 'Belanja' : 'Pembayaran'))) + '</span><b class="' + (x.a > 0 ? 'kb-up' : 'kb-down') + '">' + (x.a > 0 ? '+' : '-') + rp(Math.abs(x.a)) + '</b></div>').join('');
+  $('#cuBody').innerHTML = '<div><div class="hint">Sisa utang' + (c.ph ? ', ' + esc(c.ph) : '') + '</div><div class="kb-bal' + (bal > 0 ? ' owes' : '') + '">' + rp(bal) + '</div></div>' +
+    (bal > 0 ? '<div class="field"><label for="kbPayAmt">Terima pembayaran (Rp)</label><div style="display:flex;gap:8px"><input class="input" id="kbPayAmt" type="number" inputmode="numeric" min="1" placeholder="0"><button class="btn" type="button" data-kb="pay">Catat</button></div><div class="quick"><button class="chip" type="button" data-kb="full">Lunas ' + rp(bal) + '</button></div></div>' : '') +
+    '<details class="how"><summary>Tambah bon manual</summary><div class="field"><label for="kbBonAmt">Jumlah (Rp)</label><input class="input" id="kbBonAmt" type="number" inputmode="numeric" min="1" placeholder="0"></div><div class="field"><label for="kbBonNote">Catatan (opsional)</label><input class="input" id="kbBonNote" maxlength="60" autocomplete="off"></div><div class="btn-row"><button class="btn secondary sm" type="button" data-kb="bon">Catat bon</button></div></details>' +
+    '<div><h3 class="card-title" style="font-size:14px;margin-bottom:6px">Riwayat</h3><div class="kb-log">' + (log || '<span class="hint">Belum ada catatan.</span>') + '</div></div>';
+  const msg = 'Halo ' + c.n + ', ini pengingat dari ' + shopName() + ': sisa kasbon Anda ' + rp(bal) + '. Terima kasih.';
+  $('#cuFoot').innerHTML = '<button type="button" class="btn danger-soft" data-kb="del">Hapus</button>' +
+    (wa && bal > 0 ? '<a class="btn secondary" target="_blank" rel="noopener" href="https://wa.me/' + wa + '?text=' + encodeURIComponent(msg) + '">Ingatkan lewat WhatsApp</a>' : '') +
+    '<button type="button" class="btn" data-close>Tutup</button>';
+}
+
+/* ---------- panel pemilik ---------- */
+function renderOwner() {
+  if (!Plan.admin()) return;
+  paintOwner();
+  if (!ownBusy && Date.now() - ownAt > 10000) loadOwner();
+}
+async function loadOwner() {
+  if (ownBusy) return; ownBusy = true;
+  try { await Plan.refresh(); ownData = await Plan.overview(); ownAt = Date.now(); } catch (e) { toast(planMsg(e), { ms: 4200 }); } finally { ownBusy = false; }
+  paintOwner();
+}
+function paintOwner() {
+  const d = ownData;
+  if (d && !ownFilled) { $('#ownText').value = Plan.info().text || ''; $('#ownWa').value = Plan.info().wa || ''; ownFilled = true; }
+  if (!d) { $('#ownKpis').innerHTML = ''; $('#ownPending').innerHTML = '<p class="hint">Memuat data…</p>'; $('#ownActive').innerHTML = ''; return; }
+  $('#ownKpis').innerHTML = [['Pengguna terdaftar', String(d.users)], ['Premium aktif', String(d.active.length)], ['Pendapatan bulan ini', rp(d.revenue_month)], ['Total pendapatan', rp(d.revenue_total)]]
+    .map(([l, v]) => '<article class="card kpi"><div class="kpi-label">' + l + '</div><div class="kpi-value">' + esc(v) + '</div></article>').join('');
+  $('#ownPending').innerHTML = d.pending.length ? d.pending.map(r => '<div class="pm-req"><div class="li" style="padding:0;border:0"><div class="main"><span class="t">' + esc(r.email) + '</span><span class="s">Kode ' + esc(r.ref) + ', ' + r.months + ' bulan, ' + esc(r.method || '-') + ', atas nama ' + esc(r.payer || '-') + '</span>' +
+    (r.note ? '<span class="s">Catatan: ' + esc(r.note) + '</span>' : '') + '</div><div class="v">' + rp(r.amount) + '<small>' + esc(fDate(r.created, { day: 'numeric', month: 'short' }) + ', ' + fTime(r.created)) + '</small></div></div>' +
+    '<div class="acts"><button class="btn sm" type="button" data-own="ok" data-id="' + esc(r.id) + '">Setujui</button><button class="btn secondary sm" type="button" data-own="no" data-id="' + esc(r.id) + '">Tolak</button></div></div>').join('')
+    : emptyState('check', 'Tidak ada yang menunggu', 'Tagihan baru dari pelanggan muncul di sini.');
+  $('#ownActive').innerHTML = d.active.length ? d.active.map(a => '<div class="li"><div class="main"><span class="t">' + esc(a.email) + '</span><span class="s">sampai ' + esc(longDate(a.until)) + '</span></div><div class="v">' + Math.max(0, Math.ceil((a.until - d.now) / DAY)) + ' hari</div></div>').join('')
+    : emptyState('users', 'Belum ada pelanggan Premium', 'Pelanggan yang berlangganan muncul di sini.');
+}
+
+/* ---------- pengaturan Premium ---------- */
+function paintSettingsPlan() {
+  const adm = Plan.admin(), prem = Plan.premium();
+  $('#planCard').innerHTML = '<div><h2 class="card-title">Langganan</h2><p class="card-sub">' +
+    (adm ? 'Akun pemilik. Semua fitur Premium aktif tanpa biaya.' : prem ? (Plan.isDemo() ? 'Mode pratinjau Premium.' : 'Premium aktif sampai ' + esc(longDate(Plan.until())) + '.') : 'Paket Gratis. Premium ' + rp(Plan.price()) + ' per bulan membuka produk tanpa batas, analisis, kasbon, dan struk sendiri.') +
+    '</p></div><div class="btn-row"><button class="btn' + (prem ? ' secondary' : '') + '" type="button" data-go="' + (adm ? 'pemilik' : 'premium') + '">' + (adm ? 'Buka panel pemilik' : prem ? 'Kelola langganan' : 'Lihat Premium') + '</button></div>';
+  $('#stTarget').value = PROFILE.target || ''; $('#stAddr').value = PROFILE.addr || ''; $('#stTel').value = PROFILE.tel || ''; $('#stFoot').value = PROFILE.foot || '';
+  $('#stPaper').value = PROFILE.paper === '58' ? '58' : '80';
+  $('#pmFields').disabled = !prem;
+  $('#btnSavePrem').textContent = prem ? 'Simpan' : 'Buka Premium';
+  $('#premSetNote').hidden = prem;
+}
+
+/* ---------- pasang semua tombol ---------- */
+function wirePremium() {
+  $('#upGo').onclick = () => { $('#dlgUpsell').close(); go('premium'); };
+  document.addEventListener('click', e => { const u = e.target.closest('[data-up]'); if (u) { e.preventDefault(); upsell(u.dataset.up); } });
+
+  $('#pg-premium').addEventListener('click', async e => {
+    const dur = e.target.closest('#pmDur button'); if (dur) { pmMonths = +dur.dataset.m; renderPremium(); return; }
+    if (e.target.closest('#pmBuyBtn')) { openPay(); return; }
+    if (e.target.closest('#pmDemoBtn')) { Plan.setDemo(!Plan.isDemo()); paintPlan(); render(); return; }
+    const op = e.target.closest('[data-pay-open]');
+    if (op) { const r = Plan.requests().find(x => x.id === op.dataset.payOpen); if (r) openPay(r); return; }
+    const cx = e.target.closest('[data-pay-cancel]');
+    if (cx) {
+      const ok = await confirmBox({ title: 'Batalkan tagihan?', text: 'Jika Anda sudah transfer, hubungi pemilik sebelum membatalkan.', ok: 'Batalkan tagihan' });
+      if (!ok) return;
+      try { await Plan.cancel(cx.dataset.payCancel); toast('Tagihan dibatalkan'); renderPremium(); } catch (err) { toast(planMsg(err), { ms: 4200 }); }
+    }
+  });
+  $('#formPay').addEventListener('submit', async e => {
+    e.preventDefault();
+    if (payReq) { $('#dlgPay').close(); return; }
+    const payer = $('#payName').value.trim();
+    if (!payer) return showMsg('#payErr', 'Isi nama pengirim agar pembayaran mudah dicocokkan.');
+    const btn = $('#paySubmit'); btn.disabled = true; hideMsg('#payErr');
+    try { const r = await Plan.request(pmMonths, $('#payMethod').value, payer, $('#payNote').value.trim()); showPayStep2(r); renderPremium(); }
+    catch (err) { showMsg('#payErr', planMsg(err)); btn.disabled = false; }
+  });
+  $('#payCopy').onclick = async () => { const ok = await copyText($('#payRef').textContent); toast(ok ? 'Kode disalin' : 'Tidak bisa menyalin otomatis. Catat kodenya.'); };
+
+  /* kasbon */
+  $('#btnAddCust').onclick = () => { $('#caName').value = ''; $('#caPhone').value = ''; hideMsg('#caErr'); openDlg($('#dlgCustAdd')); setTimeout(() => $('#caName').focus(), 60); };
+  $('#formCustAdd').addEventListener('submit', e => {
+    e.preventDefault();
+    const n = $('#caName').value.trim(); if (!n) return showMsg('#caErr', 'Isi nama pelanggan.');
+    CUST.push({ id: Date.now(), n: n.slice(0, 40), ph: $('#caPhone').value.replace(/[^\d+]/g, '').slice(0, 20), t: Date.now(), log: [] });
+    $('#dlgCustAdd').close(); commit(); toast('Pelanggan ditambahkan');
+  });
+  $('#kbBody').addEventListener('click', e => { const b = e.target.closest('[data-cust]'); if (b) openCust(b.dataset.cust); });
+  $('#dlgCust').addEventListener('click', async e => {
+    const b = e.target.closest('[data-kb]'); if (!b) return;
+    const c = CUST.find(x => x.id === custId); if (!c) return;
+    const bal = custBal(c), act = b.dataset.kb;
+    if (act === 'pay' || act === 'full') {
+      const amt = act === 'full' ? bal : Math.round(+$('#kbPayAmt').value);
+      if (!(amt > 0)) return toast('Isi jumlah pembayaran.');
+      if (amt > bal) return toast('Jumlah melebihi sisa utang ' + rp(bal) + '.');
+      c.log.push({ t: Date.now(), a: -amt, note: amt === bal ? 'Lunas' : 'Pembayaran' }); commit(); paintCust(); toast(amt === bal ? 'Kasbon lunas' : 'Pembayaran dicatat');
+    } else if (act === 'bon') {
+      const amt = Math.round(+$('#kbBonAmt').value);
+      if (!(amt > 0)) return toast('Isi jumlah bon.');
+      const note = $('#kbBonNote').value.trim().slice(0, 60);
+      c.log.push({ t: Date.now(), a: amt, ...(note ? { note } : {}) }); commit(); paintCust(); toast('Bon dicatat');
+    } else if (act === 'del') {
+      const ok = await confirmBox({ title: 'Hapus pelanggan?', text: c.n + ' dan seluruh catatan kasbonnya akan dihapus' + (bal > 0 ? ', termasuk utang ' + rp(bal) : '') + '. Riwayat penjualan tidak berubah.', ok: 'Hapus pelanggan' });
+      if (!ok) return;
+      CUST = CUST.filter(x => x.id !== c.id); custId = null; $('#dlgCust').close(); commit(); toast('Pelanggan dihapus');
+    }
+  });
+  $('#swKb').onchange = renderCart;
+  $('#kbCust').onchange = renderCart;
+  $('#kbLock').onclick = () => upsell('kasbon');
+
+  /* pengaturan */
+  $('#btnSavePrem').onclick = () => {
+    if (!Plan.premium()) { go('premium'); return; }
+    const t = Math.max(0, Math.round(+$('#stTarget').value || 0));
+    PROFILE.target = t; PROFILE.addr = $('#stAddr').value.trim().slice(0, 80); PROFILE.tel = $('#stTel').value.trim().slice(0, 20);
+    PROFILE.foot = $('#stFoot').value.trim().slice(0, 60); PROFILE.paper = $('#stPaper').value === '58' ? '58' : '80';
+    saveProfile(); render(); toast('Pengaturan Premium disimpan');
+  };
+
+  /* panel pemilik */
+  $('#btnOwnerRefresh').onclick = () => loadOwner();
+  $('#pg-pemilik').addEventListener('click', async e => {
+    const b = e.target.closest('[data-own]'); if (!b) return;
+    const r = ownData && ownData.pending.find(x => x.id === b.dataset.id); if (!r) return;
+    const ok = b.dataset.own === 'ok';
+    const sure = await confirmBox({
+      title: ok ? 'Setujui pembayaran?' : 'Tolak tagihan?',
+      text: ok ? 'Pastikan ' + rp(r.amount) + ' dengan kode ' + r.ref + ' sudah masuk. Premium ' + r.email + ' akan aktif ' + r.months + ' bulan.' : 'Tagihan ' + r.ref + ' dari ' + r.email + ' akan ditolak.',
+      ok: ok ? 'Setujui dan aktifkan' : 'Tolak', danger: !ok,
+    });
+    if (!sure) return;
+    b.disabled = true;
+    try { await Plan.decide(r.id, ok); toast(ok ? 'Premium diaktifkan untuk ' + r.email : 'Tagihan ditolak'); } catch (err) { toast(planMsg(err), { ms: 4200 }); }
+    ownAt = 0; loadOwner();
+  });
+  $('#btnGrant').onclick = async () => {
+    const em = $('#ownEmail').value.trim();
+    if (!EMAIL_RE.test(em)) return toast('Isi email pelanggan yang benar.');
+    try { const r = await Plan.grant(em, +$('#ownMonths').value); toast('Premium aktif sampai ' + longDate(r.until) + ' untuk ' + r.email, { ms: 4200 }); $('#ownEmail').value = ''; ownAt = 0; loadOwner(); } catch (err) { toast(planMsg(err), { ms: 4200 }); }
+  };
+  $('#btnRevoke').onclick = async () => {
+    const em = $('#ownEmail').value.trim();
+    if (!EMAIL_RE.test(em)) return toast('Isi email pelanggan yang benar.');
+    const ok = await confirmBox({ title: 'Hentikan Premium?', text: 'Premium ' + em + ' dihentikan sekarang. Datanya tetap aman.', ok: 'Hentikan Premium' });
+    if (!ok) return;
+    try { const r = await Plan.revoke(em); toast(r && r.ok ? 'Premium dihentikan' : 'Pelanggan itu belum punya Premium'); ownAt = 0; loadOwner(); } catch (err) { toast(planMsg(err), { ms: 4200 }); }
+  };
+  $('#btnSaveBilling').onclick = async () => {
+    const info = { text: $('#ownText').value.trim().slice(0, 1200) };
+    const wa = waNumber($('#ownWa').value); if (wa) info.wa = wa;
+    try { await Plan.setBilling(info); toast('Cara pembayaran disimpan'); } catch (err) { toast(planMsg(err), { ms: 4200 }); }
+  };
+}
+
 /* ---------- router ---------- */
-const PAGES = ['beranda', 'kasir', 'stok', 'riwayat', 'pengaturan'];
-const pageFromHash = () => { const h = (location.hash || '').replace('#', ''); return PAGES.includes(h) ? h : 'beranda'; };
+const MENU = ['beranda', 'kasir', 'stok', 'riwayat', 'pengaturan'];
+const PAGES = MENU.concat(['kasbon', 'premium', 'pemilik']);
+const pageFromHash = () => { const h = (location.hash || '').replace('#', ''); return PAGES.includes(h) && (h !== 'pemilik' || Plan.admin()) ? h : 'beranda'; };
 function go(p, { push = true } = {}) {
-  if (!PAGES.includes(p)) p = 'beranda';
+  if (!PAGES.includes(p) || (p === 'pemilik' && !Plan.admin())) p = 'beranda';
   if (p !== 'kasir') stopCam();
-  const changed = p !== page, dir = Math.sign(PAGES.indexOf(p) - PAGES.indexOf(page));
+  const changed = p !== page, dir = MENU.indexOf(p) < 0 || MENU.indexOf(page) < 0 ? 0 : Math.sign(MENU.indexOf(p) - MENU.indexOf(page));
   page = p;
   PAGES.forEach(n => { $('#pg-' + n).hidden = n !== p; });
   $$('.nav-item, .tab').forEach(a => { if (a.dataset.go === p) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
@@ -2348,7 +3132,7 @@ function go(p, { push = true } = {}) {
 }
 function render() {
   if (!user) return;
-  ({ beranda: renderHome, kasir: renderPos, stok: renderStock, riwayat: renderHistory, pengaturan: renderSettings })[page]();
+  ({ beranda: renderHome, kasir: renderPos, stok: renderStock, riwayat: renderHistory, pengaturan: renderSettings, kasbon: renderKasbon, premium: renderPremium, pemilik: renderOwner })[page]();
   renderBadges();
 }
 function setPill(el, n) { el.textContent = n > 0 ? n : ''; el.dataset.n = n > 0 ? n : 0; }
@@ -2362,6 +3146,7 @@ function paintShell() {
   const name = displayName(), shop = shopName(), ini = (name || 'W').trim().charAt(0).toUpperCase();
   $('#sideName').textContent = name; $('#sideShop').textContent = shop;
   $('#sideAvatar').textContent = ini; $('#topAvatar').textContent = ini;
+  paintPlan();
 }
 
 /* ---------- Beranda ---------- */
@@ -2382,6 +3167,7 @@ function renderHome() {
   $('#sPot').textContent = rp(sum(P, p => p.s * (p.p - p.c)));
   const sl = $('#sLow'); sl.textContent = low ? low + ' produk' : 'Semua aman'; sl.classList.toggle('warn', low > 0);
   renderChart(); renderTop(st); renderStockBars(); renderRecent(); renderExpenses(st);
+  renderTarget(); renderInsights();
 }
 function renderChart() {
   chartDays = weekData();
@@ -2478,10 +3264,12 @@ function renderCart() {
     : emptyState('cart', 'Keranjang kosong', 'Pindai barcode atau pilih produk untuk memulai.');
   $('#cSub').textContent = rp(c.sub); $('#cTotal').textContent = rp(c.total); $('#cProfit').textContent = rp(c.total - c.cost);
   const cash = +$('#cCash').value || 0;
-  $('#cChange').textContent = cash ? (cash >= c.total ? rp(cash - c.total) : 'Kurang ' + rp(c.total - cash)) : '-';
+  paintKb();
+  const kbOn = Plan.premium() && $('#swKb').checked;
+  $('#cChange').textContent = cash ? (cash >= c.total ? rp(cash - c.total) : (kbOn ? 'Kasbon ' + rp(c.total - cash) : 'Kurang ' + rp(c.total - cash))) : (kbOn && c.total ? 'Kasbon ' + rp(c.total) : '-');
   $('#quickCash').innerHTML = quickAmounts(c.total).map((v, i) => '<button class="chip" type="button" data-cash="' + v + '">' + (i === 0 ? 'Uang pas' : rp(v)) + '</button>').join('');
   $('#payBtn').disabled = !c.lines.length;
-  $('#payBtn').textContent = $('#swPrint').checked ? 'Selesaikan dan cetak struk' : 'Selesaikan penjualan';
+  $('#payBtn').textContent = kbOn ? 'Selesaikan dan catat kasbon' : $('#swPrint').checked ? 'Selesaikan dan cetak struk' : 'Selesaikan penjualan';
   renderBadges();
 }
 let lastCode = '', lastAt = 0;
@@ -2508,17 +3296,26 @@ function pay() {
   const c = cartCalc();
   if (!c.lines.length) return toast('Keranjang masih kosong');
   const cash = +$('#cCash').value || 0;
-  if (cash && cash < c.total) return toast('Uang diterima kurang ' + rp(c.total - cash));
+  const kbOn = Plan.premium() && $('#swKb').checked;
+  let cust = null;
+  if (kbOn && cash < c.total) {
+    const v = $('#kbCust').value;
+    if (v === '__new') { const nm = $('#kbNew').value.trim(); if (!nm) return toast('Isi nama pelanggan baru.'); cust = { id: Date.now(), n: nm.slice(0, 40), ph: '', t: Date.now(), log: [] }; }
+    else cust = CUST.find(x => String(x.id) === v) || null;
+    if (!cust) return toast('Pilih pelanggan untuk kasbon.');
+  } else if (cash && cash < c.total) return toast('Uang diterima kurang ' + rp(c.total - cash));
   for (const l of c.lines) if (l.q > l.p.s) return toast('Stok ' + l.p.n + ' tidak cukup');
   const items = c.lines.map(l => { l.p.s -= l.q; return { id: l.p.id, e: l.p.e, n: l.p.n, q: l.q, p: l.p.p, c: l.p.c }; });
-  const sale = { id: newSaleId(), t: Date.now(), items, total: c.total, disc: c.disc, cash };
+  const bon = cust ? c.total - cash : 0;
+  const sale = { id: newSaleId(), t: Date.now(), items, total: c.total, disc: c.disc, cash, ...(bon ? { bon, cust: cust.id } : {}) };
   SALES.push(sale);
+  if (cust) { if (!CUST.includes(cust)) CUST.push(cust); cust.log.push({ t: sale.t, a: bon, note: 'Belanja', sid: sale.id }); $('#swKb').checked = false; $('#kbNew').value = ''; $('#kbCust').value = ''; }
   cart = {}; $('#cDisc').value = ''; $('#cCash').value = '';
   pane = 'items';
   commit();
   beep(660); setTimeout(() => beep(990), 140);
   $('#saleTotal').textContent = rp(c.total);
-  $('#saleSub').textContent = 'Laba kotor ' + rp(c.total - c.cost) + (cash ? ', kembalian ' + rp(cash - c.total) : '');
+  $('#saleSub').textContent = 'Laba kotor ' + rp(c.total - c.cost) + (bon ? ', kasbon ' + esc0(cust.n) + ' ' + rp(bon) : cash ? ', kembalian ' + rp(cash - c.total) : '');
   const d = $('#dlgSale'); openDlg(d);
   clearTimeout(pay.t); pay.t = setTimeout(() => { if (d.open) d.close(); }, 2800);
   if (doPrint) { clearTimeout(pay.t); setTimeout(() => { if (d.open) d.close(); printReceipt(sale); }, 500); }
@@ -2528,21 +3325,30 @@ function pay() {
 
 /* ---------- Struk ---------- */
 function receiptHtml(s) {
+  const prem = Plan.premium();
   const row = (a, b, cls) => '<div class="r-line' + (cls ? ' ' + cls : '') + '"><span>' + a + '</span><span>' + b + '</span></div>';
   const sub = sum(s.items, i => i.p * i.q);
   const lines = s.items.map(i => '<div class="r-line"><span>' + esc(i.n) + '</span></div>' + row(i.q + ' x ' + rp(i.p), rp(i.p * i.q), 'r-sub')).join('');
-  return '<div class="r-head"><b>' + esc(shopName()) + '</b><div>' + esc(fDate(s.t, { day: 'numeric', month: 'long', year: 'numeric' })) + ', ' + fTime(s.t) + '</div></div><hr>' + lines + '<hr>' +
+  const addr = prem && PROFILE.addr ? '<div>' + esc(PROFILE.addr) + '</div>' : '', tel = prem && PROFILE.tel ? '<div>Telp ' + esc(PROFILE.tel) + '</div>' : '';
+  const cu = s.bon ? CUST.find(c => c.id === s.cust) : null;
+  const foot = prem ? esc(PROFILE.foot || 'Terima kasih sudah berbelanja') : 'Terima kasih<br>sudah berbelanja<br><small>Struk dari Warung Pintar</small>';
+  return '<div class="r-head"><b>' + esc(shopName()) + '</b>' + addr + tel + '<div>' + esc(fDate(s.t, { day: 'numeric', month: 'long', year: 'numeric' })) + ', ' + fTime(s.t) + '</div></div><hr>' + lines + '<hr>' +
     row('Subtotal', rp(sub)) + (s.disc ? row('Diskon', '-' + rp(s.disc)) : '') + row('Total', rp(s.total), 'r-total') +
-    (s.cash ? row('Tunai', rp(s.cash)) + row('Kembalian', rp(Math.max(0, s.cash - s.total))) : '') +
-    '<hr><div class="r-foot">Terima kasih<br>sudah berbelanja</div>';
+    (s.bon ? row('Dibayar', rp(s.cash)) + row('Kasbon' + (cu ? ' ' + esc(cu.n) : ''), rp(s.bon)) : s.cash ? row('Tunai', rp(s.cash)) + row('Kembalian', rp(Math.max(0, s.cash - s.total))) : '') +
+    '<hr><div class="r-foot">' + foot + '</div>';
 }
 function printReceipt(s) {
   if (IN_FRAME) { toast('Cetak struk tidak bisa dari pratinjau. Buka situsnya di tab sendiri.', { ms: 4200 }); return; }
   const old = document.getElementById('receipt'); if (old) old.remove();
+  const oldPg = document.getElementById('rcPage'); if (oldPg) oldPg.remove();
+  const w58 = Plan.premium() && PROFILE.paper === '58';
+  const pg = document.createElement('style'); pg.id = 'rcPage';
+  pg.textContent = '@media print { @page { size: ' + (w58 ? '58' : '80') + 'mm auto; margin: 2mm; } }';
+  document.head.appendChild(pg);
   const el = document.createElement('div'); el.id = 'receipt'; el.innerHTML = receiptHtml(s); document.body.appendChild(el);
   document.body.classList.add('pr-on');
   let cleaned = false;
-  const done = () => { if (cleaned) return; cleaned = true; document.body.classList.remove('pr-on'); el.remove(); removeEventListener('afterprint', done); };
+  const done = () => { if (cleaned) return; cleaned = true; document.body.classList.remove('pr-on'); el.remove(); pg.remove(); removeEventListener('afterprint', done); };
   addEventListener('afterprint', done);
   setTimeout(done, 90000);
   try { window.print(); } catch (e) { done(); toast('Perangkat ini tidak bisa mencetak.'); }
@@ -2550,6 +3356,7 @@ function printReceipt(s) {
 
 /* ---------- Stok ---------- */
 function renderStock() {
+  paintLimit();
   $$('#stockFilter button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.f === stockFilter)));
   const q = stockQuery.trim().toLowerCase();
   const rows = P.filter(p => (stockFilter === 'all' || (stockFilter === 'low' && p.s > 0 && p.s <= p.m) || (stockFilter === 'out' && p.s <= 0)) &&
@@ -2570,6 +3377,7 @@ function renderStock() {
     : ic('box') + '<b>Belum ada produk</b><span>Tambahkan produk pertama Anda, atau muat data contoh di Pengaturan.</span><button class="btn sm" type="button" data-act="add-product" style="margin-top:8px">' + ic('plus') + 'Tambah produk</button>';
 }
 function openProduct(id) {
+  if (!id && !Plan.premium() && P.length >= FREE_PRODUCTS) { upsell('products'); return; }
   editingId = id || null;
   const p = id ? P.find(x => String(x.id) === String(id)) : null;
   $('#prodTitle').textContent = p ? 'Ubah produk' : 'Tambah produk';
@@ -2589,6 +3397,7 @@ function saveProduct() {
   if (P.some(p => String(p.b) === code && String(p.id) !== String(editingId))) return showMsg('#pErr', 'Barcode ini sudah dipakai produk lain.');
   const d = { e: $('#pEmoji').value.trim() || '📦', n: name, b: code, p: price, c: Math.max(0, +$('#pCost').value || 0), s: Math.max(0, Math.floor(+$('#pStock').value || 0)), m: Math.max(0, Math.floor($('#pMin').value === '' ? 5 : +$('#pMin').value)) };
   const cur = editingId ? P.find(x => String(x.id) === String(editingId)) : null;
+  if (!cur && !Plan.premium() && P.length >= FREE_PRODUCTS) { stopCam(); $('#dlgProduct').close(); upsell('products'); return; }
   if (cur) { Object.assign(cur, d); delete cur.demo; } else P.push({ id: Date.now(), ...d });
   stopCam(); $('#dlgProduct').close(); commit(); toast('Produk disimpan');
 }
@@ -2610,7 +3419,7 @@ function renderHistory() {
       }
       const s = x.s, profit = s.total - saleCost(s), nItems = sum(s.items, i => i.q);
       const sumTxt = s.items.slice(0, 3).map(i => i.e + ' ' + i.n + ' ×' + i.q).join(', ') + (s.items.length > 3 ? ' +' + (s.items.length - 3) + ' lainnya' : '');
-      return '<details class="tx"><summary><span class="time">' + fTime(s.t) + '</span><span class="what"><b>' + esc(sumTxt) + (s.demo ? ' <span class="badge demo">Contoh</span>' : '') + '</b><span>' + nItems + ' barang' +
+      return '<details class="tx"><summary><span class="time">' + fTime(s.t) + '</span><span class="what"><b>' + esc(sumTxt) + (s.bon ? ' <span class="badge warn">Kasbon</span>' : '') + (s.demo ? ' <span class="badge demo">Contoh</span>' : '') + '</b><span>' + nItems + ' barang' +
         (s.disc ? ', diskon ' + rp(s.disc) : '') + '</span></span><span class="amt">' + rp(s.total) + '<small>laba ' + rp(profit) + '</small></span></summary><div class="tx-lines">' +
         s.items.map(i => '<div><span>' + esc(i.e) + ' ' + esc(i.n) + ' ×' + i.q + '</span><span>' + rp(i.p * i.q) + '</span></div>').join('') + '</div><div class="tx-act"><button class="btn secondary sm" type="button" data-print-sale="' + esc(String(s.id)) + '">Cetak struk</button></div></details>';
     }).join('');
@@ -2643,6 +3452,7 @@ function renderSettings() {
   $('#btnDeleteAccount').hidden = Auth.mode !== 'supabase';
   $('#stVersion').textContent = 'Warung Pintar ' + VERSION;
   $('#rowInstall').hidden = appInstalled || isStandalone();
+  paintSettingsPlan();
   if (!$('#gsMsg').textContent) $('#gsMsg').textContent = UP.gsUrl ? 'URL tersimpan. Ketuk Sinkron sekarang untuk mengirim data.' : 'Belum terhubung. Ikuti langkah pemasangan di bawah.';
 }
 
@@ -2812,7 +3622,7 @@ function saveFile(name, blob) {
   return true;
 }
 function downloadBackup() {
-  const data = { app: 'warung-pintar', version: 2, exportedAt: new Date().toISOString(), shop: shopName(), products: P, sales: SALES, expenses: EXP };
+  const data = { app: 'warung-pintar', version: 2, exportedAt: new Date().toISOString(), shop: shopName(), products: P, sales: SALES, expenses: EXP, customers: CUST };
   if (saveFile('warung-pintar-cadangan-' + stamp() + '.json', new Blob([JSON.stringify(data)], { type: 'application/json' }))) toast('Cadangan diunduh');
 }
 async function restoreFile(file) {
@@ -2823,16 +3633,16 @@ async function restoreFile(file) {
   const src = d && d.app === 'warung-pintar' ? d
     : (d && (d.tk_p || d.p) ? { products: d.tk_p || d.p, sales: d.tk_s || d.s, expenses: d.tk_e || d.e } : null);
   if (!src || !Array.isArray(src.products)) return toast('File ini bukan cadangan Warung Pintar.');
-  const np = cleanProducts(src.products), ns = cleanSales(src.sales), ne = cleanExpenses(src.expenses);
+  const np = cleanProducts(src.products), ns = cleanSales(src.sales), ne = cleanExpenses(src.expenses), nc = Array.isArray(src.customers) ? cleanCustomers(src.customers) : null;
   const ok = await confirmBox({
     title: 'Pulihkan dari cadangan?',
     text: 'Data saat ini akan diganti dengan ' + np.length + ' produk, ' + ns.length + ' penjualan, dan ' + ne.length + ' catatan biaya dari file ini.',
     ok: 'Pulihkan', danger: false,
   });
   if (!ok) return;
-  const old = { p: P, s: SALES, e: EXP };
-  P = np; SALES = ns; EXP = ne; cart = {}; commit();
-  toast('Data dipulihkan', { action: 'Urungkan', ms: 8000, onAction: () => { P = old.p; SALES = old.s; EXP = old.e; commit(); toast('Pemulihan dibatalkan'); } });
+  const old = { p: P, s: SALES, e: EXP, c: CUST };
+  P = np; SALES = ns; EXP = ne; if (nc) CUST = nc; cart = {}; commit();
+  toast('Data dipulihkan', { action: 'Urungkan', ms: 8000, onAction: () => { P = old.p; SALES = old.s; EXP = old.e; CUST = old.c; commit(); toast('Pemulihan dibatalkan'); } });
 }
 
 /* Report tables, shared by Google Sheets, CSV and Excel */
@@ -2857,7 +3667,7 @@ function payload() {
       { n: 'Produk', h: ['Produk', 'Barcode', 'HPP', 'Harga jual', 'Margin (%)', 'Laba per unit', 'Stok', 'Nilai stok (HPP)'], r: P.map(p => [p.n, p.b, p.c, p.p, Math.round(margin(p) * 10) / 10, p.p - p.c, p.s, p.s * p.c]) },
       { n: 'Penjualan', h: ['Tanggal', 'Barang', 'Jumlah', 'Diskon', 'Pendapatan', 'HPP', 'Laba kotor'], r: SALES.map(s => [fmt(s.t), s.items.map(i => i.n + ' x' + i.q).join(', '), sum(s.items, i => i.q), s.disc || 0, s.total, saleCost(s), s.total - saleCost(s)]) },
       { n: 'Biaya', h: ['Tanggal', 'Kategori', 'Catatan', 'Jumlah'], r: EXP.map(e => [fmt(e.t), e.c, e.n, e.a]) },
-    ],
+    ].concat(CUST.length ? [{ n: 'Kasbon', h: ['Pelanggan', 'Telepon', 'Sisa utang'], r: CUST.map(c => [c.n, c.ph, custBal(c)]) }] : []),
   };
 }
 function exportCsv() {
@@ -3030,6 +3840,7 @@ function saleId(s) {
   if (!s.id) s.id = 'l' + Math.round(s.t).toString(36) + '-' + Math.round(s.total).toString(36) + '-' + s.items.length;
   return s.id;
 }
+const esc0 = t => String(t == null ? '' : t);
 const newSaleId = () => 's' + Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
 
 const Cloud = (() => {
@@ -3037,6 +3848,7 @@ const Cloud = (() => {
   const KINDS = {
     product: { get: () => P, set: a => { P = a; }, id: p => String(p.id), clean: d => cleanProducts([d])[0], save: () => ls.set(K('p'), P) },
     sale: { get: () => SALES, set: a => { SALES = a; }, id: saleId, clean: d => cleanSales([d])[0], save: () => ls.set(K('s'), SALES), byTime: true },
+    customer: { get: () => CUST, set: a => { CUST = a; }, id: c => String(c.id), clean: d => cleanCustomers([d])[0], save: () => ls.set(K('k'), CUST) },
     expense: { get: () => EXP, set: a => { EXP = a; }, id: e => String(e.id), clean: d => cleanExpenses([d])[0], save: () => ls.set(K('e'), EXP), byTime: true },
   };
   const LABEL = { idle: 'Tersimpan', syncing: 'Menyinkronkan', pending: 'Menunggu', error: 'Gagal sinkron', setup: 'Server belum siap', auth: 'Masuk ulang' };
@@ -3079,6 +3891,11 @@ const Cloud = (() => {
     const o = {};
     if (PROFILE.shop != null) o.shop = String(PROFILE.shop).slice(0, 40);
     if (PROFILE.owner != null) o.owner = String(PROFILE.owner).slice(0, 30);
+    if (PROFILE.addr) o.addr = String(PROFILE.addr).slice(0, 80);
+    if (PROFILE.tel) o.tel = String(PROFILE.tel).slice(0, 20);
+    if (PROFILE.foot) o.foot = String(PROFILE.foot).slice(0, 60);
+    if (PROFILE.paper === '58') o.paper = '58';
+    if (num(PROFILE.target) > 0) o.target = Math.round(num(PROFILE.target));
     return Object.keys(o).length ? o : null;
   };
 
@@ -3188,6 +4005,11 @@ const Cloud = (() => {
       const before = canon(profileData());
       if (typeof profile.shop === 'string') PROFILE.shop = profile.shop.slice(0, 40);
       if (typeof profile.owner === 'string') PROFILE.owner = profile.owner.slice(0, 30);
+      if (typeof profile.addr === 'string') PROFILE.addr = profile.addr.slice(0, 80);
+      if (typeof profile.tel === 'string') PROFILE.tel = profile.tel.slice(0, 20);
+      if (typeof profile.foot === 'string') PROFILE.foot = profile.foot.slice(0, 60);
+      if (profile.paper === '58') PROFILE.paper = '58';
+      if (num(profile.target) > 0) PROFILE.target = Math.round(num(profile.target));
       st.shadow['profile:main'] = hashOf('profile', profileData() || {});
       if (canon(profileData()) !== before) { ls.set(K('prof'), PROFILE); n++; }
     }
@@ -3748,6 +4570,7 @@ async function reveal(mode, how) {
 }
 function resetView() {
   cart = {}; pane = 'items'; posQuery = ''; stockQuery = ''; stockFilter = 'all'; histPer = '30'; per = 'today'; chartSel = 6;
+  { const kb = $('#swKb'); if (kb) kb.checked = false; }
   ['#posSearch', '#stockSearch', '#cDisc', '#cCash', '#manualCode'].forEach(s => { const el = $(s); if (el) el.value = ''; });
   clearTimeout(syncTimer);
 }
@@ -3763,6 +4586,7 @@ async function enterApp(u, { how = 'login', sample } = {}) {
   if (/^#(masuk|daftar)$/.test(location.hash)) clearHash();
   resetView();
   loadData();
+  Plan.init();
   /* A device that has never opened this account asks the server first, so a returning owner gets their own data back instead of sample data. */
   let boot = 'skip';
   if (!ls.get(K('init')) && Cloud.enabled()) boot = await Cloud.bootstrap();
@@ -3792,7 +4616,8 @@ async function logout() {
   gate.hidden = false;
   if (fancy) { document.body.classList.add('locked'); gate.classList.add('closing'); await sleep(790); }
   appEl.hidden = true;
-  user = null; P = []; SALES = []; EXP = []; PROFILE = {}; UP = {}; enterAt = 0;
+  Plan.reset(); resetPremiumUi();
+  user = null; P = []; SALES = []; EXP = []; CUST = []; PROFILE = {}; UP = {}; enterAt = 0;
   resetView();
   try { history.replaceState(null, '', location.pathname + location.search); } catch (e) { /* sandboxed preview */ }
   gate.classList.remove('closing'); document.body.classList.remove('locked');
@@ -3823,7 +4648,7 @@ async function delProduct(id) {
 /* Clear the shop. Pull first so rows saved from other devices are cleared on the server too. */
 async function wipeAll() {
   if (Cloud.enabled()) { try { await Promise.race([Cloud.run({ full: true }), sleep(6000)]); } catch (e) { /* offline: the rest goes out later */ } }
-  P = []; SALES = []; EXP = []; cart = {}; commit(); toast('Semua data toko dihapus');
+  P = []; SALES = []; EXP = []; CUST = []; cart = {}; commit(); toast('Semua data toko dihapus');
 }
 function wire() {
   /* navigation, dialogs */
@@ -3836,7 +4661,7 @@ function wire() {
     if (act) openProduct();
   });
   addEventListener('hashchange', () => { if (user) { const p = pageFromHash(); if (p !== page) go(p, { push: false }); } });
-  document.addEventListener('visibilitychange', () => { if (!document.hidden && user) render(); });
+  document.addEventListener('visibilitychange', () => { if (!document.hidden && user) { render(); Plan.refresh(); } });
   $$('dialog.modal').forEach(d => {
     let down = false;
     d.addEventListener('pointerdown', e => { down = e.target === d; });
@@ -3975,6 +4800,7 @@ function wire() {
   };
   $('#btnLogout').onclick = logout;
   $('#btnLogout2').onclick = logout;
+  wirePremium();
 }
 
 /* ---------- geser untuk pindah menu ---------- */
@@ -4011,7 +4837,7 @@ function wire() {
     else { el.style.cssText = ''; }
   };
   view.addEventListener('pointerdown', e => {
-    if (e.pointerType !== 'touch' || !e.isPrimary || !user || document.querySelector('dialog[open]')) return;
+    if (e.pointerType !== 'touch' || !e.isPrimary || !user || MENU.indexOf(page) < 0 || document.querySelector('dialog[open]')) return;
     if (e.clientX < 24 || e.clientX > innerWidth - 24 || blocked(e.target)) return;
     g = { id: e.pointerId, x: e.clientX, y: e.clientY, t: performance.now(), lock: null, dx: 0, el: $('#pg-' + page), sc: scrollers(e.target) };
   });
@@ -4027,7 +4853,7 @@ function wire() {
     if (g.lock !== 'x') return;
     g.dx = dx;
     if (reduced()) return;
-    const i = PAGES.indexOf(page), edge = (dx > 0 && i === 0) || (dx < 0 && i === PAGES.length - 1);
+    const i = MENU.indexOf(page), edge = (dx > 0 && i === 0) || (dx < 0 && i === MENU.length - 1);
     g.el.style.transition = 'none';
     g.el.style.transform = 'translateX(' + Math.round(dx * (edge ? .12 : .4)) + 'px)';
     g.el.style.opacity = String(1 - Math.min(Math.abs(dx), 260) / 700);
@@ -4036,10 +4862,10 @@ function wire() {
     if (!g || e.pointerId !== g.id) return;
     const { dx, lock, el, t } = g; g = null;
     if (lock !== 'x') return;
-    const i = PAGES.indexOf(page), dt = Math.max(1, performance.now() - t);
+    const i = MENU.indexOf(page), dt = Math.max(1, performance.now() - t);
     const far = Math.abs(dx) > Math.min(110, innerWidth * .28), fast = Math.abs(dx) > 48 && Math.abs(dx) / dt > .45;
     const next = dx < 0 ? i + 1 : i - 1;
-    if (!cancelled && (far || fast) && next >= 0 && next < PAGES.length) { reset(el, false); go(PAGES[next]); }
+    if (!cancelled && (far || fast) && next >= 0 && next < MENU.length) { reset(el, false); go(MENU[next]); }
     else reset(el, true);
   };
   view.addEventListener('pointerup', e => finish(e, false));

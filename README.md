@@ -1,10 +1,10 @@
-# Warung Pintar 2.1: paket pasang
+# Warung Pintar 2.2: paket pasang
 
 Isi folder ini siap diunggah apa adanya ke hosting statis (Netlify, Hostinger, Cloudflare Pages, GitHub Pages).
 
 | Berkas | Fungsi |
 |---|---|
-| `index.html` | Seluruh aplikasi (beranda, masuk, kasir, stok, riwayat, pengaturan) |
+| `index.html` | Seluruh aplikasi (beranda, masuk, kasir, stok, riwayat, pengaturan, kasbon, Premium, panel pemilik) |
 | `manifest.webmanifest`, `icons/` | Pasang di layar HP (ikon, nama, warna) |
 | `sw.js` | Tetap bisa dibuka tanpa internet |
 | `_headers` | Header keamanan dasar (Netlify dan Cloudflare Pages) |
@@ -16,6 +16,16 @@ Isi folder ini siap diunggah apa adanya ke hosting statis (Netlify, Hostinger, C
 2. **Authentication > SMTP**: pasang SMTP sendiri (mis. Resend, Brevo). Email bawaan Supabase sangat dibatasi jumlahnya, jadi pendaftar baru bisa tidak menerima email.
 3. **Authentication > Attack Protection**: aktifkan perlindungan kata sandi bocor jika paket Anda mendukung.
 4. Proyek paket gratis dijeda setelah lama tidak aktif. Buka dashboard sesekali, atau upgrade bila pengguna sudah banyak.
+
+## Langganan Premium (Rp 30.000 per bulan)
+
+Pelanggan bayar lewat transfer, lalu Anda mengonfirmasi. Akun pemilik selalu Premium gratis dan melihat menu **Pemilik**.
+
+1. Jalankan bagian *Premium* di `supabase-setup.sql` (sudah dijalankan di proyek Anda).
+2. Daftar di aplikasi dengan email Anda, lalu jalankan baris `insert into public.wp_admins ...` di bagian akhir berkas itu (ganti emailnya) pada SQL Editor Supabase.
+3. Buka menu **Pemilik**, isi *Cara pembayaran* (rekening atau e-wallet), lalu simpan. Teks ini tampil ke pelanggan setelah mereka membuat tagihan.
+4. Saat pelanggan transfer dan menulis kode `WP-XXXXXX`, cocokkan dengan mutasi Anda, lalu tekan **Setujui**. Premium aktif 30 hari per bulan dan menumpuk bila diperpanjang.
+5. Harga ada di tabel `wp_billing` (kolom `price`). Pembatasan fitur dijalankan di aplikasi; data langganan sendiri hanya bisa diubah lewat fungsi server milik pemilik.
 
 ## Domain sendiri
 
