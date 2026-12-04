@@ -479,6 +479,22 @@ details.how > summary { cursor: pointer; font-size: 13.5px; font-weight: 600; co
 details.how ol { margin: 8px 0; padding-left: 20px; font-size: 13px; color: var(--fg-2); display: grid; gap: 4px; }
 .danger-zone { border-color: var(--bad-line); }
 
+/* ---------- Omset bulanan ---------- */
+.mo { display: grid; gap: 14px; margin-bottom: 16px; }
+.mo .card-head { align-items: flex-start; margin: 0; }
+.mo-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.mo-col { display: grid; gap: 2px; align-content: start; padding: 14px 16px; border-radius: 14px; background: var(--surface-2); border: 1px solid var(--line); min-width: 0; }
+.mo-col:first-child { background: var(--brand-soft); border-color: transparent; }
+.mo-l { font-size: 12.5px; font-weight: 600; color: var(--muted); }
+.mo-col:first-child .mo-l { color: var(--brand-ink); }
+.mo-v { font: 700 24px/1.2 var(--font-ui); letter-spacing: -.025em; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.mo-s { font-size: 12.5px; color: var(--muted); line-height: 1.5; }
+.mo-delta { font: 700 12.5px/1 var(--font-ui); padding: 7px 10px; border-radius: 99px; background: var(--surface-2); border: 1px solid var(--line); white-space: nowrap; color: var(--muted); }
+.mo-delta.up { background: var(--brand-soft); border-color: transparent; color: var(--brand-ink); }
+.mo-delta.down { background: var(--bad-soft, var(--surface-2)); color: var(--bad-ink); }
+.mo-delta:empty { display: none; }
+.mo-prog { display: grid; gap: 6px; }
+@media (max-width: 480px) { .mo-grid { grid-template-columns: minmax(0, 1fr); } .mo-v { font-size: 22px; } }
 /* ---------- Premium ---------- */
 a.btn { text-decoration: none; }
 .pm-pill { display: inline-flex; align-items: center; gap: 6px; min-height: 32px; padding: 0 12px; border-radius: 99px; border: 1px solid var(--accent); background: var(--accent-soft); color: var(--accent-ink); font: 700 12.5px/1 var(--font-ui); cursor: pointer; white-space: nowrap; }
@@ -1772,6 +1788,18 @@ body.on-landing::before { content: ""; position: fixed; inset: 0 0 auto; height:
           </article>
         </div>
 
+        <article class="card mo anim" style="--d:5" id="moCard" aria-labelledby="moTitle">
+          <div class="card-head">
+            <div><h2 class="card-title" id="moTitle">Omset bulan ini dan bulan lalu</h2><p class="card-sub" id="moSub"></p></div>
+            <span class="mo-delta" id="moDelta" aria-live="polite"></span>
+          </div>
+          <div class="mo-grid">
+            <div class="mo-col"><span class="mo-l" id="moNowL">Bulan ini</span><span class="mo-v" id="moNowV">Rp 0</span><span class="mo-s" id="moNowS"></span></div>
+            <div class="mo-col"><span class="mo-l" id="moPrevL">Bulan lalu</span><span class="mo-v" id="moPrevV">Rp 0</span><span class="mo-s" id="moPrevS"></span></div>
+          </div>
+          <div class="mo-prog"><div class="meter" aria-hidden="true"><i id="moBar" style="width:0%"></i></div><p class="hint" id="moHint"></p></div>
+        </article>
+
         <div class="card strip anim" style="--d:5">
           <div><span class="l">Nilai stok (HPP)</span><span class="v" id="sInv">Rp 0</span></div>
           <div><span class="l">Potensi laba dari stok</span><span class="v" id="sPot">Rp 0</span></div>
@@ -2217,7 +2245,7 @@ const CONFIG = {
   /* Email kontak yang tampil di kaki halaman dan di kebijakan privasi. Kosongkan untuk menyembunyikannya. */
   CONTACT_EMAIL: '',
 };
-const VERSION = '2.2';
+const VERSION = '2.3';
 const IN_FRAME = (() => { try { return self !== top; } catch (e) { return true; } })();
 
 /* ---------- helpers ---------- */
@@ -2582,6 +2610,43 @@ function periodStats(pr) {
   const ts = SALES.filter(s => inPeriod(s.t, pr)), ex = EXP.filter(e => inPeriod(e.t, pr));
   const rev = sum(ts, s => s.total), cogs = sum(ts, saleCost), gp = rev - cogs, opx = sum(ex, e => e.a);
   return { ts, ex, rev, cogs, gp, opx, net: gp - opx, qty: sum(ts, s => sum(s.items, i => i.q)) };
+}
+function monthStats(from, to) {
+  const ts = SALES.filter(x => x.t >= from && x.t < to), rev = sum(ts, x => x.total), gp = rev - sum(ts, saleCost);
+  return { ts, n: ts.length, rev, gp, bon: sum(ts, x => x.bon || 0) };
+}
+function renderMonth() {
+  if (!$('#moCard')) return;
+  const now = new Date(), y = now.getFullYear(), m = now.getMonth(), day = now.getDate();
+  const cur0 = new Date(y, m, 1).getTime(), cur1 = new Date(y, m + 1, 1).getTime();
+  const prev0 = new Date(y, m - 1, 1).getTime(), prev1 = cur0, prevDays = Math.round((prev1 - prev0) / DAY);
+  const sameTo = new Date(y, m - 1, Math.min(day, prevDays) + 1).getTime();
+  const cur = monthStats(cur0, cur1), prev = monthStats(prev0, prev1), same = monthStats(prev0, sameTo);
+  const mName = t => fDate(t, { month: 'long', year: 'numeric' });
+  const avg = (st, days) => st.n ? rp(st.rev / days) + ' per hari' : '';
+  $('#moSub').textContent = 'Total penjualan termasuk kasbon, belum dikurangi biaya.';
+  $('#moNowL').textContent = 'Bulan ini, ' + mName(cur0);
+  $('#moPrevL').textContent = 'Bulan lalu, ' + mName(prev0);
+  count($('#moNowV'), cur.rev, rp, 700, entryDelay()); count($('#moPrevV'), prev.rev, rp, 700, entryDelay());
+  const line = (st, days, tail) => (st.n ? st.n + ' transaksi, laba kotor ' + rp(st.gp) : 'Belum ada penjualan') + (st.n ? '. ' + avg(st, days) : '') + (tail || '');
+  $('#moNowS').textContent = line(cur, day, '');
+  $('#moPrevS').textContent = line(prev, prevDays, '');
+  const dl = $('#moDelta'); dl.className = 'mo-delta';
+  if (same.rev > 0) {
+    const x = (cur.rev - same.rev) / same.rev, up = x >= 0;
+    dl.textContent = (up ? 'Naik ' : 'Turun ') + pct(Math.abs(x)); dl.classList.add(up ? 'up' : 'down');
+    dl.title = 'Dibanding bulan lalu pada tanggal 1 sampai ' + Math.min(day, prevDays);
+  } else if (cur.rev > 0) { dl.textContent = 'Bulan lalu belum ada penjualan'; dl.title = ''; }
+  else { dl.textContent = ''; dl.title = ''; }
+  const k = prev.rev > 0 ? Math.min(1, cur.rev / prev.rev) : 0;
+  $('#moBar').style.width = (k * 100).toFixed(1) + '%';
+  let hint;
+  if (prev.rev > 0) {
+    hint = cur.rev >= prev.rev ? 'Omset bulan ini sudah melewati seluruh omset bulan lalu, lebih ' + rp(cur.rev - prev.rev) + '.'
+      : 'Baru ' + Math.round(cur.rev / prev.rev * 100) + '% dari omset bulan lalu, kurang ' + rp(prev.rev - cur.rev) + ' untuk menyamai.';
+    if (same.rev > 0) hint += ' Pada tanggal 1 sampai ' + Math.min(day, prevDays) + ' bulan lalu omsetnya ' + rp(same.rev) + '.';
+  } else hint = cur.n || prev.n ? 'Perbandingan muncul setelah ada penjualan di dua bulan berturut-turut.' : 'Omset muncul setelah ada penjualan pertama.';
+  $('#moHint').textContent = hint;
 }
 function weekData() {
   const t0 = startOfDay(Date.now());
@@ -3167,7 +3232,7 @@ function renderHome() {
   $('#sPot').textContent = rp(sum(P, p => p.s * (p.p - p.c)));
   const sl = $('#sLow'); sl.textContent = low ? low + ' produk' : 'Semua aman'; sl.classList.toggle('warn', low > 0);
   renderChart(); renderTop(st); renderStockBars(); renderRecent(); renderExpenses(st);
-  renderTarget(); renderInsights();
+  renderMonth(); renderTarget(); renderInsights();
 }
 function renderChart() {
   chartDays = weekData();
