@@ -489,6 +489,12 @@ details.how ol { margin: 8px 0; padding-left: 20px; font-size: 13px; color: var(
 .mo-col:first-child .mo-l { color: var(--brand-ink); }
 .mo-v { font: 700 24px/1.2 var(--font-ui); letter-spacing: -.025em; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
 .mo-s { font-size: 12.5px; color: var(--muted); line-height: 1.5; }
+.mo-p { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin: 8px 0 4px; padding-top: 8px; border-top: 1px solid var(--line); }
+.mo-col:first-child .mo-p { border-top-color: rgba(0,0,0,.08); }
+.mo-p span { display: grid; gap: 1px; min-width: 0; }
+.mo-p i { font-style: normal; font-size: 12px; font-weight: 600; color: var(--muted); }
+.mo-p b { font: 700 16px/1.3 var(--font-ui); font-variant-numeric: tabular-nums; letter-spacing: -.01em; overflow-wrap: anywhere; }
+.mo-p b.neg { color: var(--bad-ink); }
 .mo-delta { font: 700 12.5px/1 var(--font-ui); padding: 7px 10px; border-radius: 99px; background: var(--surface-2); border: 1px solid var(--line); white-space: nowrap; color: var(--muted); }
 .mo-delta.up { background: var(--brand-soft); border-color: transparent; color: var(--brand-ink); }
 .mo-delta.down { background: var(--bad-soft, var(--surface-2)); color: var(--bad-ink); }
@@ -1815,8 +1821,8 @@ body.on-landing::before { content: ""; position: fixed; inset: 0 0 auto; height:
             <span class="mo-delta" id="moDelta" aria-live="polite"></span>
           </div>
           <div class="mo-grid">
-            <div class="mo-col"><span class="mo-l" id="moNowL">Bulan ini</span><span class="mo-v" id="moNowV">Rp 0</span><span class="mo-s" id="moNowS"></span></div>
-            <div class="mo-col"><span class="mo-l" id="moPrevL">Bulan lalu</span><span class="mo-v" id="moPrevV">Rp 0</span><span class="mo-s" id="moPrevS"></span></div>
+            <div class="mo-col"><span class="mo-l" id="moNowL">Bulan ini</span><span class="mo-v" id="moNowV">Rp 0</span><div class="mo-p"><span><i>Laba kotor</i><b id="moNowG">Rp 0</b></span><span><i>Laba bersih</i><b id="moNowN">Rp 0</b></span></div><span class="mo-s" id="moNowS"></span></div>
+            <div class="mo-col"><span class="mo-l" id="moPrevL">Bulan lalu</span><span class="mo-v" id="moPrevV">Rp 0</span><div class="mo-p"><span><i>Laba kotor</i><b id="moPrevG">Rp 0</b></span><span><i>Laba bersih</i><b id="moPrevN">Rp 0</b></span></div><span class="mo-s" id="moPrevS"></span></div>
           </div>
           <div class="mo-prog"><div class="meter" aria-hidden="true"><i id="moBar" style="width:0%"></i></div><p class="hint" id="moHint"></p></div>
           <div class="mo-tw"><table class="mo-tbl" id="moTbl"></table></div>
@@ -2268,7 +2274,7 @@ const CONFIG = {
   /* Email kontak yang tampil di kaki halaman dan di kebijakan privasi. Kosongkan untuk menyembunyikannya. */
   CONTACT_EMAIL: '',
 };
-const VERSION = '2.4';
+const VERSION = '2.5';
 const IN_FRAME = (() => { try { return self !== top; } catch (e) { return true; } })();
 
 /* ---------- helpers ---------- */
@@ -2659,9 +2665,10 @@ function renderMonth() {
   $('#moNowL').textContent = 'Bulan ini, ' + mName(cur0);
   $('#moPrevL').textContent = 'Bulan lalu, ' + mName(prev0);
   count($('#moNowV'), cur.rev, rp, 700, entryDelay()); count($('#moPrevV'), prev.rev, rp, 700, entryDelay());
-  const line = (st, days, tail) => (st.n ? st.n + ' transaksi, laba kotor ' + rp(st.gp) : 'Belum ada penjualan') + (st.n ? '. ' + avg(st, days) : '') + (tail || '');
-  $('#moNowS').textContent = line(cur, day, '');
-  $('#moPrevS').textContent = line(prev, prevDays, '');
+  const line = (st, days) => st.n ? st.n + ' transaksi. ' + avg(st, days) : 'Belum ada penjualan';
+  $('#moNowS').textContent = line(cur, day);
+  [['Now', cur], ['Prev', prev]].forEach(([k, st]) => { $('#mo' + k + 'G').textContent = rp(st.gp); const n = $('#mo' + k + 'N'); n.textContent = rp(st.net); n.classList.toggle('neg', st.net < 0); $('#mo' + k + 'G').classList.toggle('neg', st.gp < 0); });
+  $('#moPrevS').textContent = line(prev, prevDays);
   const dl = $('#moDelta'); dl.className = 'mo-delta';
   if (same.rev > 0) {
     const x = (cur.rev - same.rev) / same.rev, up = x >= 0;
